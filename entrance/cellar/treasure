@@ -15,31 +15,32 @@
 
 if ! grep  --only-matching amulet <<< $I &> /dev/null; then
     cat << EOF
-You have found an emerald **amulet**!
+Ура! Вот это находка: изумрудный амулет (**amulet**)!
 
-To collect treasure, you must have a variable to hold your inventory.
+Чтобы собирать сокровища, нужна волшебная сумка - инвентарь.
+В терминале это "переменная": коробочка с именем, где хранятся слова.
 
-Create a variable and add your treasure to it like this:
+Создай переменную I и положи в неё сокровище вот так:
 
 export I=amulet,\$I
 
-You can always check your wealth with this command:
+А заглянуть в свою сумку и пересчитать богатства можно так:
 
 echo \$I
 
 EOF
     if [ -d ../.chapel ] || [ -d ../.vault ] || [ -d ../.scrap ]; then
         echo ""
-        echo "You hear stone grinding in the distance..."
-        echo "New passages have opened in the entrance above!"
-        echo "Return to the entrance and look around with: ls"
+        echo "Где-то вдали со скрежетом сдвигаются каменные плиты..."
+        echo "Наверху, у входа (entrance), открылись новые проходы!"
+        echo "Вернись ко входу и осмотрись заклинанием: ls"
         echo ""
     fi
     mv ../.chapel ../chapel 2>/dev/null
     mv ../.vault ../vault 2>/dev/null
     mv ../.scrap ../scrap 2>/dev/null
 else
-    echo "This treasure has already been taken."
+    echo "Это сокровище уже кто-то забрал."
 fi
 
 

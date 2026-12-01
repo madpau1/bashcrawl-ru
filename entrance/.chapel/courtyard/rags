@@ -17,30 +17,30 @@ ITEMS=("rags" "fish")
 
 if ! grep --quiet "${ITEMS[0]}" <<< "$I" ; then
     cat << EOF
-There's a pile of old **rags**.  They are old and worn with
-age, and probably fell off of some poor adventurer.
+Тут лежит куча старых лохмотьев (**rags**). Они совсем
+истрёпанные. Наверное, их потерял какой-то бедный путник.
 
 EOF
-    printf "Do you want to take the rags? y/n  "
+    printf "Возьмёшь лохмотья? y/n  "
 
     read RESP
 
     if [ "$RESP" = "y" -o "$RESP" = "Y" ];then
         cat << EOF
-As you take the rags from the floor, you find a salted fish,
-probably from the rations of the former owner of these rags.
-Prefix these items to your inventory:
+Ты поднимаешь лохмотья, а под ними — солёная рыбка (fish)!
+Видно, это был обед их прежнего хозяина.
+Положи обе находки в свою сумку (инвентарь). Набери:
 
 export I=$(IFS=, ; echo "${ITEMS[*]}"),\$I
 
-Remember, you can check your inventory
+Помни: заглянуть в сумку можно так
 
 echo \$I
 
 EOF
     fi
 else
-    echo "The rags have already been taken"
+    echo "Лохмотья уже забрали"
 fi
 #
 #

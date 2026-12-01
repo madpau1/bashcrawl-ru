@@ -17,32 +17,32 @@ ITEM=sword
 
 if ! grep --quiet "$ITEM" <<< "$I" ; then
     cat << EOF
-You have found a gleaming silver **sword**!  You marvel at
-its craftsmanship, and you recall tales from your childhood
-of the great mystic king Rannismir who bore such a sword to
-protect the kingdom from the undead.
+Ты нашёл сверкающий серебряный меч (**sword**)! Какая
+тонкая работа! Ты вспоминаешь сказки из детства про
+великого волшебного короля Раннисмира. С таким же мечом
+он защищал королевство от злых мертвецов.
 
-Add this item to your inventory:
+Положи меч в свою сумку (инвентарь):
 
 export I=$ITEM,\$I
 
-Remember, you can check your inventory:
+Помни: заглянуть в сумку можно так:
 
 echo \$I
 
 EOF
     if [ -d ../../.chapel ] || [ -d ../../.vault ] || [ -d ../../.scrap ]; then
         echo ""
-        echo "You hear stone grinding in the distance..."
-        echo "New passages have opened in the entrance above!"
-        echo "Return to the entrance and look around with: ls"
+        echo "Вдалеке со скрежетом сдвигаются камни..."
+        echo "Наверху, у входа (entrance), открылись новые проходы!"
+        echo "Вернись ко входу и осмотрись командой: ls"
         echo ""
     fi
     mv ../../.chapel ../../chapel 2>/dev/null
     mv ../../.vault ../../vault 2>/dev/null
     mv ../../.scrap ../../scrap 2>/dev/null
 else
-    echo "This treasure has already been taken."
+    echo "Это сокровище уже забрали."
 fi
 
 

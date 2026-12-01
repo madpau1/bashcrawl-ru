@@ -14,17 +14,17 @@
 #
 if [ -e drum ]; then
     cat << EOF
-War drums pound in the distance, giving Nyarlathotep
-strength.
+Где-то вдали гремят боевые барабаны: бум! бум! бум!
+Они придают Ньярлатхотепу силы.
 
-If you know a spell to un-summon the drums, Nyarlathotep
-would probably weaken! If you know how to look up a new
-command, learn the "mv" command now.
+Если ты знаешь заклинание, чтобы прогнать барабан (drum),
+Ньярлатхотеп наверняка ослабеет!  Умеешь искать подсказки
+про новые команды?  Тогда самое время изучить команду "mv".
 
 EOF
 else
     cat << EOF
-The drumming has stopped.  Now is your chance to attack!
+Барабаны затихли.  Вот он, твой шанс — в атаку!
 
 EOF
 fi

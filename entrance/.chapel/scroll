@@ -1,63 +1,64 @@
 
 ================================================================================
-                     ⛪ THE HIDDEN CHAPEL
+                     ⛪ ТАЙНАЯ ЧАСОВНЯ
 ================================================================================
 
-There is writing upon the wall.
+На стене что-то написано.
 
-It is written in the common language of the land.
+Буквы понятные — это обычный язык нашего королевства.
 
-It appears to be inscribed in blood:
+Похоже, надпись сделана красной-красной краской... или кровью?
 
-           T U R N    B A C K
+           П О В Е Р Н И    Н А З А Д
 
-You can feel the chill of ancient spirits lingering here.
-But brave adventurers press on, for the chapel holds secrets
-that cannot be found on the main path.
+Здесь веет холодком — будто рядом бродят древние духи.
+Но смелые искатели приключений идут дальше! Ведь в часовне
+спрятаны тайны, которых не найти на главной дороге.
 
 ================================================================================
-                   HIDDEN ROOMS & ls -a
+                   ТАЙНЫЕ КОМНАТЫ И ls -a
 ================================================================================
 
-Not all chambers are visible to the untrained eye.
-Some rooms begin with a dot (.) making them HIDDEN.
+Не все комнаты видны обычным глазом.
+Если имя комнаты начинается с точки (.), она СПРЯТАНА.
 
-COMMAND            PURPOSE
+КОМАНДА            ЧТО ДЕЛАЕТ
 --------           --------
-ls -a              Reveal ALL files, including hidden ones
-ls -la             Detailed view of all files (hidden + visible)
+ls -a              Показать ВСЕ файлы, даже спрятанные
+ls -la             Подробно показать все файлы (и спрятанные, и обычные)
 
-Try it now:
+Попробуй прямо сейчас:
 
     $ ls -a
 
-You may discover doorways you never knew existed.
+Вдруг найдёшь двери, о которых даже не догадывался?
 
 ================================================================================
-                   HISTORY RECALL
+                   ПАМЯТЬ КОМАНД
 ================================================================================
 
-Speaking of turning back:
+Кстати, о том, чтобы «повернуть назад»:
 
-You can re-use previous commands by pressing the
-UP and DOWN arrow to scroll through your history.
-Try it!
+Терминал помнит команды, которые ты уже вводил!
+Нажимай стрелки ВВЕРХ и ВНИЗ, чтобы листать их,
+как страницы волшебной книги. Попробуй!
 
 ================================================================================
-                  PATHS FROM THE CHAPEL
+                  ДОРОГИ ИЗ ЧАСОВНИ
 ================================================================================
 
-The chapel connects to mysterious areas:
+Из часовни ведут дороги в загадочные места:
 
-    courtyard/     An open area with a fountain and strange rags
-    graveyard/     A solemn resting place with hidden tombs
+    courtyard/     Двор с фонтаном и странными лохмотьями
+    graveyard/     Тихое кладбище с тайными гробницами
 
-Each path teaches different skills. The graveyard holds
-secrets visible only with ls -a (look for the mausoleum).
+На каждой дороге ты научишься чему-то новому. На кладбище
+есть тайна, которую видно только через ls -a (ищи склеп —
+mausoleum).
 
-NAVIGATION:
-    cd courtyard    Explore the chapel grounds
-    cd graveyard    Visit the resting place of the fallen
-    cd ..           Return to the entrance
+КУДА ИДТИ:
+    cd courtyard    Осмотреть двор часовни
+    cd graveyard    Зайти на старое кладбище
+    cd ..           Вернуться ко входу
 
 ================================================================================

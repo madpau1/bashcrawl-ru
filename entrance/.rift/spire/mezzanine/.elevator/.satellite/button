@@ -14,19 +14,19 @@
 #
 
 cat << EOF
-You see a glowing red button with what appears to be an
-arrow pointing down inscribed on its face.
+Перед тобой светится красная кнопка. На ней
+нарисована стрелка, которая смотрит вниз.
 
 EOF
-printf "Are you tempted to press the button?  y/n  "
+printf "Ну что, нажмёшь на кнопку?  y/n  "
 read RESP
 
 if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
-    echo "The doors slide open, revealing a small chamber."
+    echo "Двери тихо разъезжаются, а за ними — маленькая комнатка."
     echo "DOWN" > ../.direction
     ln -sf .. door &> /dev/null && \
         sleep 10 && \
-        echo "The doors slide closed." && \
+        echo "Двери с шорохом закрываются." && \
         unlink door &
     echo
 fi

@@ -14,10 +14,10 @@
 #
 if ! grep  --quiet --only-matching hair <<< $I; then
     cat << eof
-You have found a lock of the **hair** of a god!  Add it to your inventory.
+Ты нашёл прядь волос самого бога — **hair**!  Положи её в свою сумку.
 
 eof
 else
-    echo "This treasure has already been taken."
+    echo "Это сокровище уже забрали."
 fi
 

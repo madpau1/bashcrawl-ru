@@ -13,20 +13,20 @@
 # We're happy to provide hints.
 #
 cat << EOF
-A metal box sits upon the ground.  It appears to be
-illuminated from within.  There is a window in the box. The
-window is black, but there is luminescent writing.
+На земле стоит железный ящик (box). Кажется, он светится
+изнутри! В ящике есть окошко. Окошко чёрное, но на нём
+горят светящиеся буквы.
 
 EOF
-printf "Do you want to read the writing? y/n  "
+printf "Хочешь прочитать надпись? y/n  "
 read RESP
 
 if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
     cat << EOF
 
 .--------------------------------,
-|       Welcome to POSIX         |
-|   Enter your username:         |
+|    Добро пожаловать в POSIX    |
+|   Введи имя пользователя:      |
 '--------------------------------'
 EOF
    read RESP
@@ -35,11 +35,12 @@ EOF
        cat << EOF > armour
 #!/bin/bash
 cat << eof
-Welcome, ${USER}, to your POSIX system.  You have learnt much,
-and now you have the basic knowledge you need to become a
-truly powerful wizard.
+Добро пожаловать, ${USER}, в твою систему POSIX! Ты многому
+научился. Теперь ты знаешь всё самое главное, чтобы стать
+по-настоящему могучим волшебником.
 
-You have found magickal armour.  Add it to your inventory.
+Ты нашёл волшебные доспехи (armour)! Положи их в свой
+инвентарь.
 
 eof
 touch .armour
@@ -47,12 +48,12 @@ touch .bless
 
 EOF
         chmod +x armour
-        echo "You feel magic in the air."
+        echo "Ты чувствуешь, как в воздухе искрится магия."
    fi
 else
     cat << EOF
-The box is full of mystery, and it's often best not to look
-too deeply into puzzles.
+Ящик полон тайн. А в некоторые загадки лучше
+не заглядывать слишком глубоко...
 
 EOF
 fi

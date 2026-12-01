@@ -1,56 +1,56 @@
 
 ================================================================================
-                      THE ANCIENT LIBRARY
+                      ДРЕВНЯЯ БИБЛИОТЕКА
 ================================================================================
 
-You are in a small library.  There are shelves on all
-sides of the room, containing many books and knick-knacks.
-Some of these shelves look like they haven't been moved
-in centuries...
+Ты в маленькой библиотеке. Со всех сторон стоят полки,
+а на них — книги и всякие забавные мелочи.
+Кажется, некоторые полки никто не сдвигал уже
+много-много веков...
 
-Before you, there is a small table with a very large
-book open on it.
+Прямо перед тобой маленький столик. На нём лежит
+огромная раскрытая книга.
 
 ================================================================================
-                   THE ART OF SELF-LEARNING: man
+                   КАК УЧИТЬСЯ САМОМУ: man
 ================================================================================
 
-The greatest skill a terminal mage can learn is how to
-learn MORE on their own.  The 'man' command opens the
-manual page for any command:
+Самое главное умение мага терминала — учиться новому
+САМОМУ. Команда 'man' открывает руководство (manual)
+для любой команды:
 
-COMMAND            PURPOSE
+КОМАНДА            ЗАЧЕМ
 --------           --------
-man ls             Read the manual for 'ls'
-man grep           Read the manual for 'grep'
-man chmod          Read the manual for 'chmod'
+man ls             Прочитать руководство по 'ls'
+man grep           Прочитать руководство по 'grep'
+man chmod          Прочитать руководство по 'chmod'
 
-Inside a man page, use the same controls as 'less':
-    SPACE = next page
-    b     = previous page
-    /word = search for 'word'
-    q     = quit
+В руководстве всё работает так же, как в 'less':
+    SPACE = следующая страница (пробел)
+    b     = предыдущая страница
+    /word = найти слово 'word'
+    q     = выйти
 
-You can also use --help for a quick summary:
+А ещё можно добавить --help и получить короткую подсказку:
 
     ls --help
     grep --help
 
 ================================================================================
-                    THE ANCIENT TOME
+                    ДРЕВНИЙ ФОЛИАНТ
 ================================================================================
 
-The great book on the table appears to be an ancient tome
-of terminal wisdom.  To read it:
+Большая книга на столе — это древний фолиант (tome),
+полный мудрости терминала. Чтобы его прочитать:
 
     ./tome
 
 ================================================================================
-                       NAVIGATION
+                       КАК ХОДИТЬ
 ================================================================================
 
-    cd ..            Return to the hall
-    cd ../..         Return to the aviary
-    cd ../../..      Return to the courtyard
+    cd ..            Вернуться в зал
+    cd ../..         Вернуться в птичник
+    cd ../../..      Вернуться во внутренний двор
 
 ================================================================================

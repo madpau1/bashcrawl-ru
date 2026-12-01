@@ -1,85 +1,85 @@
 
 ================================================================================
-                           ANCIENT SCROLL OF SIGHT
+                            ДРЕВНИЙ СВИТОК ЗРЕНИЯ
 ================================================================================
 
-It is pitch black in these catacombs.
-You have magickal spells that reveal the world around you.
+В этих подземельях темно, хоть глаз выколи.
+Но у тебя есть волшебные заклинания, которые освещают всё вокруг.
 
 ================================================================================
-                      BASIC MOVEMENT INCANTATIONS
+                        ЗАКЛИНАНИЯ ДЛЯ ПУТЕШЕСТВИЙ
 ================================================================================
 
-COMMAND            PURPOSE                      DESCRIPTION
+КОМАНДА            ЗАЧЕМ                        ЧТО ДЕЛАЕТ
 --------           --------                     -----------
-ls                 See room contents            List all items in current room
-cd directory       Move to a room               Enter a directory (room)
-cd ..              Go back                      Return to the previous room
-pwd                Where am I?                  Print your current location
+ls                 Осмотреть комнату            Показать всё, что есть в комнате
+cd directory       Войти в комнату              Войти в папку (комнату)
+cd ..              Вернуться назад              Выйти в прошлую комнату
+pwd                Где я?                       Показать, где ты сейчас
 
 ================================================================================
-                         MAGICKAL VIEWING SPELLS
+                       ВОЛШЕБНЫЕ ЗАКЛИНАНИЯ ДЛЯ ЧТЕНИЯ
 ================================================================================
 
-COMMAND            PURPOSE                      DESCRIPTION
+КОМАНДА            ЗАЧЕМ                        ЧТО ДЕЛАЕТ
 --------           --------                     -----------
-cat filename       View scrolls fully           Display entire scroll content
-less filename      Read long scrolls            Page through text (q to quit)
-head filename      Peek at scroll start         See first 10 lines only
-tail filename      Check scroll ending          See last 10 lines only
-wc filename        Count scroll contents        Count lines, words, characters
+cat filename       Прочитать весь свиток        Показать свиток целиком
+less filename      Читать длинный свиток        Листать текст (q - выход)
+head filename      Заглянуть в начало           Только первые 10 строк
+tail filename      Заглянуть в конец            Только последние 10 строк
+wc filename        Измерить свиток              Сосчитать строки, слова, символы
 
-Try looking around this room, then move into one of the next rooms.
-
-================================================================================
-                          EXAMPLE INCANTATIONS
-================================================================================
-
-    $ pwd                    # Where am I?
-    $ ls                     # What is in this room?
-    $ cat scroll             # Read a scroll (you are doing this now!)
-    $ less scroll            # Page through a long scroll (press q to quit)
-    $ head scroll            # See just the beginning
-    $ tail scroll            # See just the ending
-    $ wc scroll              # How long is this scroll?
-    $ cd cellar              # Move into the cellar
-    $ cd ..                  # Come back to where you were
-
-Remember to cast these spells when you discover new scrolls and treasures!
+Осмотрись в этой комнате, а потом шагни в одну из соседних.
 
 ================================================================================
-                           THE FIRST CHALLENGE
+                            ПРИМЕРЫ ЗАКЛИНАНИЙ
 ================================================================================
 
-Before you venture deeper into the catacombs, you must prove your mastery
-of the viewing spells. Practice reading this very scroll with different
-commands to understand their power.
+    $ pwd                    # Где я?
+    $ ls                     # Что есть в этой комнате?
+    $ cat scroll             # Прочитать свиток (ты делаешь это прямо сейчас!)
+    $ less scroll            # Листать длинный свиток (q - выход)
+    $ head scroll            # Посмотреть только начало
+    $ tail scroll            # Посмотреть только конец
+    $ wc scroll              # Какой длины этот свиток?
+    $ cd cellar              # Спуститься в подвал (cellar)
+    $ cd ..                  # Вернуться туда, где ты был(а)
 
-SIDE PATH -- BUILD YOUR OWN WORKSHOP:
-The workshop does not exist yet -- a true mage does not merely explore
-rooms, they CONJURE them. Build your first room with your bare hands:
+Не забывай читать эти заклинания, когда найдёшь новые свитки и сокровища!
 
-    mkdir workshop           # Conjure a new room from the void
-    cd workshop              # Step inside the room you just made
-    pwd                      # Confirm the room is real
-    touch hammer             # Forge your first artifact
-    ls                       # Behold your creation
-    cd ..                    # Return here to the entrance
+================================================================================
+                             ПЕРВОЕ ИСПЫТАНИЕ
+================================================================================
 
-You have just bent the dungeon to your will. mkdir, touch, ls, and cd
-are the foundation of all creation magick.
+Прежде чем идти глубже в подземелье, докажи, что владеешь заклинаниями
+чтения. Прочитай этот самый свиток разными командами и посмотри,
+на что способно каждое заклинание.
 
-NEXT DESTINATION:
-When you are ready, seek the CELLAR -- a chamber that lies beneath this
-entrance. The cellar holds ancient secrets about seeing through illusions
-and distinguishing between doorways and objects.
+ТРОПИНКА В СТОРОНУ - ПОСТРОЙ СВОЮ МАСТЕРСКУЮ:
+Мастерской (workshop) пока нет. Настоящий маг не только ходит по
+комнатам - он их СОЗДАЁТ! Построй свою первую комнату своими руками:
+
+    mkdir workshop           # Наколдовать новую комнату из пустоты
+    cd workshop              # Войти в только что созданную комнату
+    pwd                      # Убедиться, что комната настоящая
+    touch hammer             # Выковать свой первый предмет - молот
+    ls                       # Полюбоваться своим творением
+    cd ..                    # Вернуться сюда, ко входу
+
+Подземелье только что послушалось тебя! mkdir, touch, ls и cd -
+это основа любой магии созидания.
+
+КУДА ДАЛЬШЕ:
+Когда будешь готов(а), найди ПОДВАЛ (cellar) - он прямо под этим
+входом. В подвале хранятся древние тайны: как разглядеть спрятанное
+и как отличить дверь в комнату от простого предмета.
 
     cd cellar
 
-LOST? Remember these two spells:
-    pwd                      Shows exactly where you are
-    cd ..                    Takes you back one room
+ЗАБЛУДИЛСЯ? Запомни два спасительных заклинания:
+    pwd                      Показывает, где ты сейчас
+    cd ..                    Возвращает на одну комнату назад
 
-May your terminal skills grow strong, brave adventurer!
+Пусть твоя сила в терминале растёт, отважный искатель приключений!
 
 ================================================================================

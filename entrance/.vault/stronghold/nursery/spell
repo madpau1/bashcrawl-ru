@@ -14,32 +14,32 @@
 #
 if [[ -e potion ]]; then
     cat << EOF
-You have summoned a potion from afar.  You drink it quickly
-and feel a surge of strength.
+Ты призвал зелье (potion) издалека!  Ты быстро выпиваешь
+его и чувствуешь, как в тебя вливаются силы.
 
-Add 5 HP to your score.
+Прибавь себе 5 очков здоровья (HP).
 
 let HP=HP+5
 
 EOF
 else
     cat << EOF
-A page from a druid's tome of incantations lies on the
-ground.  It reveals to you how to summon a healing potion:
+На земле лежит страница из книги заклинаний друида.
+Она рассказывает, как призвать лечебное зелье:
 
-# To find a file on your system, use the find command.  For
-# example, to search this room:
+# Чтобы найти файл, используй команду find.  Например,
+# чтобы обыскать эту комнату:
 
 find . -name "potion"
 
-# Once you've found a potion, copy it to this directory and
-# run this spell script again.
+# Когда найдёшь зелье (potion), скопируй его в эту комнату
+# и снова запусти это заклинание (./spell).
 
-There are no potions in this room.  But try searching
-starting at the entrance.
+В этой комнате зелий нет.  Попробуй искать, начиная
+от самого входа (entrance).
 
-Hint: use pwd to determine how many rooms (folders) are
-between you and the entrance.
+Подсказка: команда pwd покажет, сколько комнат (папок)
+между тобой и входом.
 
 EOF
 

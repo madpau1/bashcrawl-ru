@@ -16,18 +16,18 @@
 ITEM=crystal
 
 if ! [ -f .bless ] ; then
-    printf "Do you have an ice crystal? y/n  "
+    printf "У тебя есть ледяной кристалл (crystal)? y/n  "
     read RESP
 
     if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
         if grep  --quiet --only-matching "$ITEM" <<< "$I" ; then
             cat << EOF
-You place the ice crystal among the shards of glass.  The
-sword in your hands becomes cold.  You feel the power of
-1000 blizzards coursing through it.
+Ты кладёшь ледяной кристалл среди осколков стекла.  Меч
+в твоих руках становится холодным-прехолодным.  В нём
+бушует сила тысячи снежных бурь!
 
-Don't forget to remove the crystal from your inventory.  Try
-the following command:
+Не забудь убрать кристалл (crystal) из своей сумки.
+Попробуй вот такую команду:
 
 export I=\$(sed 's/$ITEM,//' <<< \$I)
 EOF
@@ -35,22 +35,22 @@ EOF
             exit 0
         else
             cat << EOF
-You search in your inventory but find nothing that seems like
-a crystal
+Ты роешься в сумке, но не находишь ничего похожего
+на кристалл (crystal)
 
 EOF
         fi
     fi
     cat << EOF
-You sense that the glass shards are searching for something.
-Whatever it is, you cannot provide it now.
+Ты чувствуешь: осколки стекла что-то ищут.
+Но что бы это ни было, сейчас у тебя этого нет.
 
-Walk with care.
+Шагай осторожно.
 
 EOF
 else
     cat << EOF
-You already placed the ice crystal among the shards of glass
+Ты уже положил ледяной кристалл среди осколков стекла
 
 EOF
 fi

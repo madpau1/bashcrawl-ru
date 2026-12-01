@@ -19,37 +19,37 @@ FUNCTIONS=${FUNCTIONS%entrance*}entrance/.functions
 . $FUNCTIONS
 
 cat << EOF
-As your hand hovers over the array of chests, you feel an eerie
-pull toward one in particular.
+Ты протягиваешь руку над рядом сундуков. И вдруг чувствуешь
+странную силу: тебя тянет к одному из них.
 
 EOF
-printf "What is the number of your choice?  "
+printf "Какой номер ты выбираешь?  "
 
 read RESP
 
 if [ "$RESP" -eq "27121981" ]; then
    
     cat << EOF
-As you pry it open, a soft creak reveals its contents. You find a
-trove of ancient **gold coins**, a jewel-encrusted **bracelet**
-with a large emerald, and a set of **silver keys** engraved with 
-mysterious runes. The treasures glimmer with a hint of long-
-forgotten wealth and secrets.
+Ты поддеваешь крышку, она тихо скрипит и открывается. Внутри —
+клад! Старинные золотые монеты (**goldcoins**), браслет
+(**bracelet**) с драгоценными камнями и большим изумрудом
+и связка серебряных ключей (**silverkeys**) с таинственными
+рунами. Сокровища сверкают и хранят давно забытые тайны.
 
-Add the Items to your inventory with:
+Положи их в свой мешок (инвентарь) такой командой:
 
 export I=goldcoins,bracelet,silverkeys,\$I,
 
 EOF
 else
     cat << EOF
-Ignoring the subtle warnings, you lift the lid, and in that instant,
-a deep rumble echoes through the chamber. The marble walls crack wider,
-and dust cascades from the ceiling. The room shudders violently, debris
-raining down as the ancient structure begins to collapse around you,
-triggered by an unwise choice.
+Ты не слушаешь тихих предупреждений и поднимаешь крышку. В тот же миг
+по залу прокатывается глухой гул. Мраморные стены трескаются,
+с потолка сыплется пыль. Комната сильно трясётся, сверху падают
+камни, и старый склеп начинает рушиться прямо вокруг тебя.
+Это был неправильный выбор!
 
-You have been slain by the collapsed mausoleum.
+Тебя завалило в рухнувшем склепе. Игра окончена.
 
 EOF
     mv ../mausoleum ../.mausoleum

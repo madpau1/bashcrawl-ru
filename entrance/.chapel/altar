@@ -16,19 +16,19 @@
 ITEM=trinket
 
 function askPutBackOnAltar() {
-    echo "Do you want to put the trinket back on the altar? y/n  "
+    echo "Положить безделушку (trinket) обратно на алтарь? y/n  "
     read RESP
     return $([ "$RESP" = "y" -o "$RESP" = "Y" ])
 }
 
 function askPutInInventory() {
-    echo "Do you want to take the trinket for yourself? y/n  "
+    echo "Забрать безделушку (trinket) себе? y/n  "
     read RESP
     return $([ "$RESP" = "y" -o "$RESP" = "Y" ])
 }
 
 function askPutBackOnGround() {
-    echo "Do you want to put the trinket back on the ground ?"
+    echo "Положить безделушку (trinket) обратно на пол?"
     echo "y/n  "
     read RESP
     return $([ "$RESP" = "y" -o "$RESP" = "Y" ])
@@ -36,23 +36,23 @@ function askPutBackOnGround() {
 
 function putOnAltar() {
     cat << EOF
-You place the trinket upon the altar.  You feel a gentle
-breeze pass through the room.
+Ты кладёшь безделушку на алтарь. По комнате пробегает
+тёплый ласковый ветерок. Кажется, кто-то говорит тебе «спасибо».
 
 EOF
     touch .bless
 }
 
 function putInInventory() {
-    echo "Remember to add the trinket to your inventory!"
+    echo "Не забудь добавить безделушку (trinket) в свой мешок — инвентарь!"
     echo ""
     touch .curse
 }
 
 function leaveOnGround() {
     cat << EOF
-You leave the trinket where it lies.  There is a great
-sadness here.  You feel compelled to move on.
+Ты оставляешь безделушку там, где она лежит. Вокруг становится
+очень-очень грустно. Тебе хочется поскорее уйти отсюда.
 
 EOF
     touch .curse
@@ -60,14 +60,14 @@ EOF
 
 function remindRemoveInventory() {
     cat << EOF
-Don't forget to remove the trinket from your inventory.  Try
-the following command:
+Не забудь убрать безделушку (trinket) из инвентаря. Введи
+вот такую команду:
 
 export I=$(sed "s/$ITEM,//" <<< "$I")
 EOF
 }
 
-echo "In the corner is a decaying old altar of some forgotten god."
+echo "В углу стоит старый, рассыпающийся алтарь какого-то забытого бога."
 
 if grep --quiet "$ITEM" <<< "$I" ; then
     if askPutBackOnAltar ; then
@@ -78,7 +78,7 @@ if grep --quiet "$ITEM" <<< "$I" ; then
         leaveOnGround
         remindRemoveInventory
     else
-        echo -e "You keep the trinket in your inventory\n"
+        echo -e "Ты оставляешь безделушку у себя в инвентаре\n"
     fi
 elif [ -f .bless ]; then
     if askPutInInventory ; then
@@ -88,7 +88,7 @@ elif [ -f .bless ]; then
         leaveOnGround
         rm .bless
     else
-        echo -e "You leave the trinket on the altar\n"
+        echo -e "Ты оставляешь безделушку лежать на алтаре\n"
     fi
 elif [ -f .curse ]; then
     if askPutBackOnAltar ; then
@@ -101,8 +101,8 @@ elif [ -f .curse ]; then
     fi
 else
     cat << EOF
-There is a small trinket on the ground.  It looks religious
-in nature.
+На полу лежит маленькая безделушка (trinket). Похоже,
+это какой-то священный амулетик из старого храма.
 
 EOF
     if askPutBackOnAltar ; then

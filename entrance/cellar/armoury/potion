@@ -16,13 +16,13 @@
 # check if we found that bottle already ...
 if [ "${HP:-0}" -gt 0 ] ; then
   cat <<EOF
-You checked that bottle already. 
+Ты уже проверял эту бутылочку.
 EOF
 else
 # let's investigate the bottle...
 cat << EOF
-You have found a potion bottle of swirling
-green liquid. Do you want to drink it?  y/n
+Ты нашёл бутылочку с зельем. Внутри кружится
+зелёная жидкость. Выпьешь её?  y/n
 
 EOF
 # Keep asking until the answer is y or n. On end of input, fall through
@@ -31,28 +31,29 @@ while read RESP; do
   case "$RESP" in
     y|Y|n|N) break ;;
   esac
-  echo "Please answer y or n."
+  echo "Ответь, пожалуйста, y (да) или n (нет)."
   RESP=""
 done
 
 if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
    cat << EOF
-The taste of a rustic green plant fills your mouth.  It
-warms and strengthens you.
+На вкус как свежая травка с лесной поляны. По телу
+разливается тепло, и ты чувствуешь себя сильнее!
 
-Create a variable for your health points (HP).  You have
-15HP:
+Создай переменную для очков здоровья (HP). Переменная —
+это волшебная коробочка с именем, где хранится число.
+У тебя 15 HP:
 
 export HP=15
 
 EOF
 else
     cat << EOF
-You weren't born yestermorn.  This potion is probably
-poison.
+Ты не вчера родился! Наверняка это зелье — яд.
 
-Create a variable for your health points (HP).  You have
-10HP:
+Создай переменную для очков здоровья (HP). Переменная —
+это волшебная коробочка с именем, где хранится число.
+У тебя 10 HP:
 
 export HP=10
 
@@ -61,16 +62,16 @@ EOF
 fi
 
 cat << EOF
-You can check your health at any time:
+Проверить здоровье можно в любой момент:
 
 echo \$HP
 
 EOF
 if [ -d ../../.chapel ] || [ -d ../../.vault ] || [ -d ../../.scrap ]; then
     echo ""
-    echo "You hear stone grinding in the distance..."
-    echo "New passages have opened in the entrance above!"
-    echo "Return to the entrance and look around with: ls"
+    echo "Вдалеке со скрежетом сдвигаются камни..."
+    echo "Наверху, у входа (entrance), открылись новые проходы!"
+    echo "Вернись ко входу и осмотрись командой: ls"
     echo ""
 fi
 mv ../../.chapel ../../chapel 2>/dev/null

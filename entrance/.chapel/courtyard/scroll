@@ -1,47 +1,48 @@
 
 ================================================================================
-                         THE COURTYARD
+                         ДВОР ЧАСОВНИ
 ================================================================================
 
-There is a great fountain in the center of this courtyard.
-The waters are bright and clear in the magickal light
-emanating from your eyes.
+Посреди двора стоит огромный фонтан. Вода в нём чистая
+и сверкает в волшебном свете, который льётся
+из твоих глаз.
 
-There were once plants growing here, but they are all
-dead and gnarled now.
+Когда-то здесь росли цветы и кусты, но теперь они
+засохли и скрючились.
 
-If you stand still here, you can hear the soft rippling
-of water, and even the occasional splash.
+Если замереть и прислушаться, слышно, как тихонько
+журчит вода, а иногда что-то плюхает.
 
-Perhaps there are fish that yet live in the fountain?
+Может, в фонтане до сих пор живут рыбки?
 
 ================================================================================
-                    IDENTIFYING OBJECTS: file
+                    КАК УЗНАТЬ, ЧТО ЭТО: file
 ================================================================================
 
-This courtyard is full of unusual objects.  How do you know
-what something IS before you touch it?
+Во дворе полно странных предметов. Как узнать, что это
+ТАКОЕ, прежде чем трогать?
 
-COMMAND            PURPOSE                      DESCRIPTION
+КОМАНДА            ЧТО ДЕЛАЕТ                   ПОДРОБНЕЕ
 --------           --------                     -----------
-file item          Identify an object           Shows what type of file it is
-ls -l              Inspect in detail            Permissions, size, and date
+file item          Узнать, что за предмет       Показывает, какого типа файл
+ls -l              Рассмотреть поближе          Права, размер и дата
 
-Try examining the objects here:
+Осмотри предметы вокруг:
 
     $ file fountain
     $ file rags
     $ ls -l
 
-The 'file' command reveals the true nature of things — whether
-an object is a script, text, data, or something else entirely.
+Команда 'file' — как волшебная лупа: она показывает, что
+перед тобой на самом деле — скрипт (маленькая программа),
+текст, данные или что-то совсем другое.
 
 ================================================================================
-                       NAVIGATION
+                       КУДА ИДТИ
 ================================================================================
 
-    cd aviary        Enter the frost-bitten aviary ahead
-    cd ..            Return to the chapel
-    pwd              Confirm your location
+    cd aviary        Войти в ледяной птичник (aviary) впереди
+    cd ..            Вернуться в часовню
+    pwd              Проверить, где ты сейчас
 
 ================================================================================

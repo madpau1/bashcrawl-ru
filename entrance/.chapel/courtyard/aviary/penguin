@@ -20,81 +20,81 @@ FUNCTIONS=${FUNCTIONS%entrance*}entrance/.functions
 
 penguin_bite () {
     cat << EOF
-The penguin gnaws at your Bag of Holding, hoping for a
-morsel.  Finding nothing, it takes a nip at your hand for 1
-point of damage. (let "HP=HP-1").  You may avoid this damage
-if you have a sword and wish to attack the penguin.
+Пингвин теребит клювом твою Бездонную Сумку: вдруг там
+вкусняшка?  Ничего не найдя, он щиплет тебя за руку: минус 1
+очко здоровья. (let "HP=HP-1").  Этого можно избежать,
+если у тебя есть меч (sword) и ты решишь напасть на пингвина.
 
 EOF
-printf "Do you want to attack the penguin? y/n  "
+printf "Напасть на пингвина? y/n (y — да, n — нет)  "
 	read RESP
 	if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
         cat << EOF
-You attack the penguin, quickly doing away with it with one
-quick slash.  This draws the attention of the other penguins
-in the room.  They band together and rush at you. You fight
-your best.
+Ты взмахиваешь мечом, и пингвин улетает кувырком!
+Но это видят все остальные пингвины в зале.  Они
+собираются в стаю и бросаются на тебя. Ты отбиваешься
+изо всех сил.
 
 EOF
         let HP=HP-5
         export HP
         if [ "$HP" -le 0 ]; then
             cat << EOF
-The mob of penguins reduces your hit points to zero.  You
-are slain by the mob.
+Стая пингвинов отняла у тебя всё здоровье до нуля.
+Пингвины победили.
 
 EOF
             gameover
             exit 1
         else
             cat << EOF
-But a mob of penguins does not tolerate oppression, and you
-soon find yourself sealed in a block of ice.  You stay,
-perfectly preserved for 128 years. When you are thawed, you
-may continue your adventure.
+Но стая пингвинов не прощает обид, и вскоре они
+вмораживают тебя в огромную ледяную глыбу.  Там ты
+стоишь целых 128 лет, целый и невредимый. Когда лёд растает,
+можно будет продолжить приключение.
 
 EOF
         fi
 	else
         let HP=HP--
         export HP
-	    echo "You keep things in perspective, and do not lash out at the penguin."
+	    echo "Ты сохраняешь спокойствие и не обижаешь пингвина."
 	fi
 }
 
 cat << EOF
-One of the birds finally notices your presence.  It turns
-its head sideways, seemingly beckoning for you to come
-closer.
+Одна из птиц наконец замечает тебя.  Она наклоняет
+голову набок, будто зовёт подойти
+поближе.
 
 EOF
-printf "Do you get closer? y/n  "
+printf "Подойдёшь поближе? y/n (y — да, n — нет)  "
 read RESP
 
 if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
     cat << EOF
-You take a step forward, and the bird rushes toward you, its
-mouth open wide.
+Ты делаешь шаг вперёд, и птица бежит к тебе, широко
+раскрыв клюв.
 
 EOF
-    printf "Do you happen to have a fish? y/n  "
+    printf "А у тебя случайно нет рыбки (fish)? y/n  "
     read RESP
 
     if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
         if grep  --quiet --only-matching fish <<< $I; then
             cat << EOF
 
-You toss the fish at the penguin,  which catches the fish
-mid-air and gobbles it down.
+Ты бросаешь рыбку пингвину, и он ловит её прямо
+на лету и мигом проглатывает. Ам!
 
-Don't forget to remove the fish from your inventory.  Try
-the following command:
+Не забудь убрать рыбку (fish) из инвентаря.  Вот
+заклинание для этого:
 
 export I=\$(sed "s/fish//; s/,,/,/" <<< \$I)
 
 EOF
         else
-            echo "You don't have a fish!"
+            echo "Ой, а рыбки-то у тебя нет!"
             echo
             penguin_bite
         fi
@@ -103,8 +103,8 @@ EOF
    fi
 else
     cat << EOF
-You back away from the penguin carefully.  It loses interest
-in you and waddles away.
+Ты осторожно пятишься от пингвина.  Ему становится скучно,
+и он вперевалочку уходит прочь.
 
 EOF
 

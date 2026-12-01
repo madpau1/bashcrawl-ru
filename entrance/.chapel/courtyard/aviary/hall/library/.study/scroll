@@ -1,91 +1,93 @@
 
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│                      📜 THE HIDDEN STUDY 📜                                 │
-│                    Shell Functions & Custom Commands                         │
+│                      📜 ТАЙНЫЙ КАБИНЕТ 📜                                   │
+│                Функции оболочки и свои собственные команды                   │
 └──────────────────────────────────────────────────────────────────────────────┘
 
-You step through the opening behind the bookshelf and find
-yourself in a small, dusty study.  Stacks of parchment cover
-every surface.  The walls are lined with strange diagrams —
-flowcharts, loops, and branching paths drawn in faded ink.
+Ты пролезаешь в щель за книжной полкой и попадаешь
+в маленький пыльный кабинет. Повсюду лежат стопки
+пергамента. На стенах — странные схемы, нарисованные
+выцветшими чернилами: стрелочки, петли и развилки.
 
-On the desk, a leather-bound grimoire glows faintly.
+На письменном столе тихонько светится книга заклинаний
+в кожаном переплёте — гримуар (grimoire).
 
 ────────────────────────────────────────────────────────────────────────────────
-⚡ THE ART OF CRAFTING SPELLS: Shell Functions
+⚡ ИСКУССТВО СОЗДАНИЯ ЗАКЛИНАНИЙ: функции оболочки
 ────────────────────────────────────────────────────────────────────────────────
 
-In the terminal, you can CREATE your own commands using
-shell functions.  A function is a named block of commands
-that you can call by name, just like a built-in spell.
+В терминале можно СОЗДАВАТЬ свои собственные команды!
+Для этого есть функции оболочки (shell functions).
+Функция — это набор команд с именем. Ты зовёшь её по
+имени, и она работает, как встроенное заклинание.
 
-The syntax is:
+Вот как она пишется:
 
     function_name () {
         command1
         command2
     }
 
-For example, to create a command called 'inventory' that
-shows your items:
+Например, создадим команду 'inventory' (инвентарь),
+которая показывает твои вещи:
 
     inventory () { echo $I; }
 
-After defining it, just type:
+Теперь просто набери:
 
     inventory
 
-And your inventory is displayed!
+И ты увидишь всё, что лежит у тебя в мешке!
 
 ────────────────────────────────────────────────────────────────────────────────
-⚡ CREATING THE BASHCRAWL COMMAND: bc
+⚡ СОЗДАЁМ КОМАНДУ BASHCRAWL: bc
 ────────────────────────────────────────────────────────────────────────────────
 
-The diagrams on the wall describe a powerful meta-spell — a
-command called 'bc' that summons the Bashcrawl help system
-from anywhere in the dungeon.
+Схемы на стене описывают могучее мета-заклинание —
+команду 'bc'. Она вызывает помощника Bashcrawl
+из любого места подземелья.
 
-To create it, speak these words:
+Чтобы создать её, произнеси такие слова:
 
     bc () { bash $BASHCRAWL_ROOT/help.sh "$@"; }
     export -f bc
 
-Now you can use it from any room:
+Теперь её можно звать из любой комнаты:
 
-    bc              Show contextual help for your location
-    bc commands     Show the full command reference
-    bc map          Show the dungeon map
+    bc              Подсказка о том месте, где ты стоишь
+    bc commands     Полный список команд
+    bc map          Карта подземелья
 
-But wait — this spell will fade when you close the terminal.
-To make it permanent, inscribe it into your personal scroll
-of incantations:
+Но подожди — это заклинание исчезнет, когда ты закроешь
+терминал. Чтобы оно осталось навсегда, запиши его в свой
+личный свиток заклинаний (файл ~/.bashrc):
 
     echo 'bc () { bash $BASHCRAWL_ROOT/help.sh "$@"; }' >> ~/.bashrc
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ FUNCTION vs ALIAS                                                           │
+│ ФУНКЦИЯ или ПСЕВДОНИМ (alias)                                               │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│  alias    │ Simple text substitution  │ alias ll='ls -la'                  │
-│  function │ Full logic + arguments    │ greet () { echo "Hello $1"; }      │
+│  alias    │ Простая замена текста     │ alias ll='ls -la'                  │
+│  function │ Целая логика + аргументы  │ greet () { echo "Hello $1"; }      │
 │           │                           │                                     │
-│  Use aliases for shortcuts.  Use functions when you need                    │
-│  arguments ($1, $2, ...) or complex logic (if/then/loops).                 │
+│  Alias — для коротких сокращений. Функция — когда нужны                     │
+│  аргументы ($1, $2, ...) или сложная логика (if/then/циклы).               │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 ────────────────────────────────────────────────────────────────────────────────
-🗡️ THE GRIMOIRE
+🗡️ ГРИМУАР
 ────────────────────────────────────────────────────────────────────────────────
 
-The grimoire on the desk contains an even deeper secret.
-Run it to unlock a portal to the very SOURCE of the help
-system — where the spells are written:
+В гримуаре на столе спрятан секрет ещё глубже.
+Запусти его — и откроется портал к самому ИСТОЧНИКУ
+помощника, туда, где пишутся все заклинания:
 
     ./grimoire
 
 ────────────────────────────────────────────────────────────────────────────────
-                           NAVIGATION
+                           КАК ХОДИТЬ
 ────────────────────────────────────────────────────────────────────────────────
 
-    cd ..            Return to the library
-    cd ../..         Return to the hall
+    cd ..            Вернуться в библиотеку
+    cd ../..         Вернуться в зал
 

@@ -1,237 +1,237 @@
 
 ################################################################################
-#                🌟 THE CELLAR OF TRUE SIGHT - ENHANCED TERMINAL VISION       #
+#                🌟 ПОДВАЛ ИСТИННОГО ЗРЕНИЯ - ВОЛШЕБНЫЙ ВЗГЛЯД                 #
 ################################################################################
 
-🔮 ANCIENT WISDOM: Seeing Beyond the Veil
+🔮 ДРЕВНЯЯ МУДРОСТЬ: Как видеть сквозь туман
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-*The air grows thick with mystical energy as you descend into the cellar...*
-*Here, ancient magic teaches adventurers to distinguish reality from illusion.*
+*Ты спускаешься в подвал (cellar), и воздух вокруг будто искрится от магии...*
+*Здесь древнее волшебство учит отличать настоящее от обманок.*
 
-**Illusions are strong here.** It is difficult to tell what is a doorway and what is an object.
-The untrained eye sees only a simple list of names, but the wise terminal mage learns to
-perceive the **true nature** of all things in the catacombs.
+**Здесь живут сильные иллюзии.** Трудно понять, где дверь, а где просто вещь.
+Обычный глаз видит только список имён. Но мудрый маг терминала умеет
+разглядеть **настоящую суть** всего, что есть в катакомбах.
 
 --------------------------------------------------------------------------------
-⚡ THE ENHANCED SIGHT SPELL: ls -F
+⚡ ЗАКЛИНАНИЕ ЗОРКОГО ВЗГЛЯДА: ls -F
 --------------------------------------------------------------------------------
 
-The magic spell you use to look can be **augmented** with powerful enchantments.
+Заклинание, которым ты смотришь вокруг (ls), можно **усилить** волшебной буквой.
 
-*Master this incantation to pierce through the veils of confusion...*
+*Выучи эти слова, и туман больше тебя не обманет...*
 
-┌─ ENHANCED SIGHT INCANTATION ───────────────────────────────────────────────┐
+┌─ ЗАКЛИНАНИЕ ЗОРКОГО ВЗГЛЯДА ────────────────────────────────────────────────┐
 │                                                                             │
-│ $ ls -F                           # Cast enhanced sight spell              │
+│ $ ls -F                           # Произнеси заклинание зоркого взгляда    │
 │                                                                             │
-│ Expected Manifestation:                                                     │
-│ scroll  treasure*  armoury/  README.md                                     │
+│ Что ты увидишь:                                                             │
+│ scroll  treasure*  armoury/  README.md                                      │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-🎯 What the Mystical Symbols Reveal
+🎯 Что рассказывают волшебные значки
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-When you cast `ls -F`, the mystical energies reveal secrets through their symbols:
+Когда ты пишешь `ls -F`, в конце имён появляются значки. Они выдают секреты:
 
 ┌─────────────────┬────────────────────────────┬──────────────────────────────┐
-│ SYMBOL          │ TYPE                       │ DESCRIPTION                  │
+│ ЗНАЧОК          │ ЧТО ЭТО                    │ ОПИСАНИЕ                     │
 ├─────────────────┼────────────────────────────┼──────────────────────────────┤
-│ /               │ Directory (Chamber)        │ Rooms you can enter          │
-│ *               │ Executable (Encounter)     │ Interactive adventures       │
-│ @               │ Symbolic Link (Portal)     │ Magickal doorways            │
-│ |               │ Named Pipe (Channel)       │ Communication pathways       │
-│ =               │ Socket (Connection)        │ Network junction points      │
-│ (none)          │ Regular File (Scroll)      │ Documents and knowledge      │
+│ /               │ Папка (Комната)            │ Сюда можно войти             │
+│ *               │ Программа (Встреча)        │ Её можно запустить           │
+│ @               │ Ссылка (Портал)            │ Волшебная дверь-переход      │
+│ |               │ Канал (Труба)              │ Путь для передачи вестей     │
+│ =               │ Сокет (Связь)              │ Узел для связи по сети       │
+│ (ничего)        │ Обычный файл (Свиток)      │ Тексты и знания              │
 └─────────────────┴────────────────────────────┴──────────────────────────────┘
 
 ################################################################################
-#              🪄 THE ALIAS ENCHANTMENT: Permanent Spell Enhancement          #
+#              🪄 ЧАРЫ ПСЕВДОНИМА: Заклинание, которое запоминается            #
 ################################################################################
 
-You can avoid having to type `ls -F` every time by weaving a **command alias** -
-a permanent enchantment that enhances your basic spells:
+Чтобы не писать `ls -F` каждый раз, можно сплести **псевдоним** (alias) -
+это волшебное короткое имя, которое прячет внутри длинное заклинание:
 
-╭─ PERMANENT ENHANCEMENT SPELL ──────────────────────────────────────────────╮
+╭─ ЗАКЛИНАНИЕ-ПСЕВДОНИМ ──────────────────────────────────────────────────────╮
 │                                                                             │
-│ $ alias ls='ls -F'                # Weave the permanent enchantment        │
+│ $ alias ls='ls -F'                # Сплети чары псевдонима                  │
 │                                                                             │
-│ Effect: Your basic 'ls' spell now carries enhanced sight                   │
+│ Что будет: обычное 'ls' теперь само видит зорким взглядом                   │
 │                                                                             │
 ╰─────────────────────────────────────────────────────────────────────────────╯
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-🎓 Understanding Shell Aliases
+🎓 Что такое псевдоним (alias)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-This is known as a **shell alias** or **command alias**. With this alias active:
+Это называется **псевдоним команды** (alias). Пока чары действуют:
 
-• Typing simply `ls` by itself will automatically run `ls -F`
-• Your spell becomes permanently enhanced for this terminal session  
-• The magic persists until you close your terminal or create a new alias
+• Ты пишешь просто `ls`, а терминал сам выполняет `ls -F`
+• Заклинание остаётся усиленным, пока открыт этот терминал
+• Магия пропадёт, когда ты закроешь терминал или сплетёшь новый псевдоним
 
 --------------------------------------------------------------------------------
-🔄 Try It Out! - Interactive Learning Path
+🔄 Попробуй сам! - Шаг за шагом
 --------------------------------------------------------------------------------
 
-PRACTICE PATH: Discovery → Understanding → Mastery
+ТРОПА УЧЕНИКА: Открытие → Понимание → Мастерство
 
-    1. FIRST STEP: Cast the enhanced spell manually
+    1. ПЕРВЫЙ ШАГ: Произнеси усиленное заклинание сам
        $ ls -F
 
-    2. SECOND STEP: Create the permanent enchantment  
+    2. ВТОРОЙ ШАГ: Сплети чары псевдонима
        $ alias ls='ls -F'
 
-    3. THIRD STEP: Test your enhanced spell
+    3. ТРЕТИЙ ШАГ: Проверь, как работает обычное ls
        $ ls
 
-    4. FOURTH STEP: Verify the magic worked
+    4. ЧЕТВЁРТЫЙ ШАГ: Убедись, что магия сработала
        $ alias ls
-       (This reveals your current alias definition)
+       (Терминал покажет, что спрятано в твоём псевдониме)
 
 ################################################################################
-#                  🏆 ADVANCED SIGHT TECHNIQUES: Master's Methods             #
+#                  🏆 ЗОРКОСТЬ МАСТЕРА: Тайные приёмы                         #
 ################################################################################
 
-⚡ COLOR-ENHANCED VISION: Advanced Sight Magic
+⚡ ЦВЕТНОЕ ЗРЕНИЕ: Магия красок
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-For terminals that support color magic, enhance your sight even further:
+Если твой терминал умеет показывать цвета, сделай взгляд ещё ярче:
 
-╭─ CHROMATIC ENHANCEMENT SPELL ──────────────────────────────────────────────╮
+╭─ ЗАКЛИНАНИЕ РАДУГИ ─────────────────────────────────────────────────────────╮
 │                                                                             │
-│ $ alias ls='ls -F --color=auto'   # Weave color into your sight            │
+│ $ alias ls='ls -F --color=auto'   # Добавь цвета в свой взгляд              │
 │                                                                             │
-│ Color Manifestations:                                                       │
-│ • Blue: Directories (chambers)                                             │
-│ • Green: Executables (encounters)                                          │
-│ • Cyan: Symbolic links (portals)                                           │
-│ • White: Regular files (scrolls)                                           │
+│ Какие бывают цвета:                                                         │
+│ • Синий: папки (комнаты)                                                    │
+│ • Зелёный: программы (встречи)                                              │
+│ • Голубой: ссылки (порталы)                                                 │
+│ • Белый: обычные файлы (свитки)                                             │
 │                                                                             │
 ╰─────────────────────────────────────────────────────────────────────────────╯
 
-⚡ DETAILED INSPECTION: The Master's Eye
+⚡ ПОДРОБНЫЙ ОСМОТР: Глаз мастера
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-When you need to examine items more thoroughly:
+Когда нужно рассмотреть всё-всё как следует:
 
-╭─ COMPREHENSIVE SIGHT SPELL ────────────────────────────────────────────────╮
+╭─ ЗАКЛИНАНИЕ ВСЕВИДЯЩЕГО ГЛАЗА ──────────────────────────────────────────────╮
 │                                                                             │
-│ $ ls -laF                         # Master-level inspection spell          │
+│ $ ls -laF                         # Заклинание осмотра для мастеров         │
 │                                                                             │
-│ This reveals hidden knowledge:                                              │
-│ • -l: Long format (permissions, size, modification time)                   │
-│ • -a: Hidden files (starting with '.')                                     │
-│ • -F: Your familiar file type indicators                                   │
+│ Оно открывает тайное:                                                       │
+│ • -l: длинный список (права, размер, время изменения)                       │
+│ • -a: скрытые файлы (их имена начинаются с точки '.')                       │
+│ • -F: уже знакомые тебе значки в конце имён                                 │
 │                                                                             │
 ╰─────────────────────────────────────────────────────────────────────────────╯
 
 ################################################################################
-#          🎯 CELLAR CHALLENGE: Master the Enhanced Sight Spells              #
+#          🎯 ИСПЫТАНИЕ ПОДВАЛА: Освой заклинания зоркого взгляда              #
 ################################################################################
 
-Before you may claim the **emerald amulet** that awaits in this chamber,
-prove your mastery of the ancient sight arts:
+Прежде чем забрать **изумрудный амулет** (amulet), что ждёт в этой комнате,
+докажи, что владеешь древним искусством зоркости:
 
-REQUIRED TASKS:
+ЗАДАНИЯ:
+~~~~~~~~
+✅ Зоркий взгляд: набери ls -F и посмотри, что на самом деле лежит в подвале
+✅ Чары псевдонима: сплети псевдоним alias ls='ls -F'
+✅ Проверка магии: убедись, что простое ls теперь тоже показывает значки
+✅ Всё осмотри: найди зорким взглядом все комнаты и все встречи
+✅ Найди сокровище: отыщи файл treasure в этой комнате и изучи его
+
+ЧТО ТЫ НАЙДЁШЬ:
 ~~~~~~~~~~~~~~~
-✅ Cast Enhanced Sight: Use ls -F to see the true nature of this cellar
-✅ Create Permanent Enhancement: Set up the alias ls='ls -F' enchantment  
-✅ Test Your Magic: Verify that plain ls now shows file type indicators
-✅ Explore Thoroughly: Use enhanced sight to identify all chambers and encounters
-✅ Find the Treasure: Locate and examine the treasure file in this room
+В этом подвале зоркий взгляд должен показать:
 
-EXPECTED DISCOVERIES:
-~~~~~~~~~~~~~~~~~~~~
-In this cellar, your enhanced sight should reveal:
-
-┌─ CHAMBER CONTENTS ──────────────────────────────────────────────────────────┐
+┌─ ЧТО ЕСТЬ В КОМНАТЕ ────────────────────────────────────────────────────────┐
 │                                                                             │
-│ 🏰 Directories ending with / (chambers you can enter)                      │
-│ 🗡️ Executables ending with * (encounters you can experience)               │
-│ 📜 Regular files with no suffix (scrolls to read)                          │
+│ 🏰 Папки со знаком / на конце (комнаты, куда можно войти)                   │
+│ 🗡️ Программы со знаком * на конце (встречи, которые можно запустить)        │
+│ 📜 Обычные файлы без значка (свитки, которые можно прочитать)               │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 ################################################################################
-#               💡 PATH TO MASTERY: Building Terminal Intuition               #
+#               💡 ПУТЬ К МАСТЕРСТВУ: Чутьё мага терминала                     #
 ################################################################################
 
-🧠 WHY THIS KNOWLEDGE MATTERS:
+🧠 ЗАЧЕМ ЭТО ЗНАТЬ:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Understanding file types is **fundamental** to terminal mastery:
+Понимать, какой файл перед тобой, - это **самое главное** для мага терминала:
 
-• **Safety**: Know if something is executable before running it
-• **Navigation**: Quickly identify which items are directories
-• **Efficiency**: Understand your environment at a glance
-• **Problem-solving**: Debug issues by understanding file types
+• **Безопасность**: заранее знаешь, что файл - программа, и не запускаешь зря
+• **Путешествия**: сразу видишь, какие имена - это комнаты-папки
+• **Скорость**: одним взглядом понимаешь, что тебя окружает
+• **Решение загадок**: легче найти поломку, если знаешь, где какой файл
 
-🚀 REAL-WORLD APPLICATIONS:
+🚀 ГДЕ ЭТО ПРИГОДИТСЯ В НАСТОЯЩЕЙ ЖИЗНИ:
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-╭─ PROFESSIONAL CONTEXTS ────────────────────────────────────────────────────╮
+╭─ НАСТОЯЩИЕ МАСТЕРА ─────────────────────────────────────────────────────────╮
 │                                                                             │
-│ • System Administration: Quickly assess directory contents                 │
-│ • Development: Identify scripts, configs, and executables                  │
-│ • Debugging: Understand file permissions and types                         │
-│ • Automation: Write scripts that handle different file types               │
+│ • Хранители компьютеров: быстро смотрят, что лежит в папках                 │
+│ • Программисты: находят скрипты, настройки и программы                      │
+│ • Охотники за ошибками: разбираются с правами и типами файлов               │
+│ • Создатели роботов-помощников: пишут скрипты для разных файлов             │
 │                                                                             │
 ╰─────────────────────────────────────────────────────────────────────────────╯
 
-💰 TREASURE VAULT: The Emerald Amulet Awaits
+💰 СОКРОВИЩНИЦА: Тебя ждёт изумрудный амулет
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-Once you've mastered the enhanced sight spell and understand the true nature
-of files in the terminal realm, seek out the **treasure** in this chamber.
+Когда освоишь зоркий взгляд и поймёшь, какие бывают файлы в царстве
+терминала, ищи в этой комнате **сокровище** (treasure).
 
-The emerald amulet you'll find here is more than decoration - it unlocks
-**new pathways** deeper into the catacombs, revealing hidden chambers that
-were previously concealed from untrained eyes.
+Изумрудный амулет (amulet) - не просто украшение! Он открывает
+**новые тропы** вглубь катакомб и показывает тайные комнаты, которые
+раньше были спрятаны от глаз новичков.
 
 ################################################################################
-#                        🗺️ NEXT STEPS IN YOUR JOURNEY                       #
+#                        🗺️ КУДА ИДТИ ДАЛЬШЕ                                  #
 ################################################################################
 
-With mastery of enhanced sight spells, new mystical pathways reveal themselves:
+Ты освоил зоркий взгляд, и перед тобой открываются новые волшебные тропы:
 
-AVAILABLE PATHS:
+КУДА МОЖНО ПОЙТИ:
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ 🗡️ The Armoury: Weapon Mastery Training                                    │
-│    Access: cd armoury                                                       │
-│    Focus: Combat skills and file manipulation                              │
-│    Rewards: Executable permissions and advanced file operations            │
+│ 🗡️ Оружейная (armoury): учимся владеть оружием                              │
+│    Как попасть: cd armoury                                                  │
+│    Чему научишься: боевые навыки и работа с файлами                         │
+│    Награда: права на запуск и хитрые приёмы с файлами                       │
 │                                                                             │
-│ ⛪ Hidden Chapel: Sacred Knowledge Vault                                    │
-│    Access: [unlock condition - collect 3 treasures]                        │
-│    Focus: Secret commands and advanced techniques                           │
-│    Skills: Hidden file manipulation and system secrets                     │
+│ ⛪ Тайная часовня (chapel): хранилище священных знаний                      │
+│    Как попасть: [нужно собрать 3 сокровища]                                 │
+│    Чему научишься: секретные команды и мастерские приёмы                    │
+│    Умения: скрытые файлы и тайны системы                                    │
 │                                                                             │
-│ 💰 The Vault: Master's Inventory Domain                                     │
-│    Access: [requires emerald amulet from this chamber]                     │
-│    Focus: Environment variables and inventory management                    │
-│    Rewards: Variable manipulation and state management                      │
+│ 💰 Хранилище (vault): владения хозяина сумки                                │
+│    Как попасть: [нужен изумрудный амулет из этой комнаты]                   │
+│    Чему научишься: переменные окружения и сумка с вещами                    │
+│    Награда: умение менять переменные и хранить состояние игры               │
 │                                                                             │
-│ 🔧 The Scrap: System Information Sanctum                                   │
-│    Access: [requires completion of armoury trials]                         │
-│    Focus: System information and debugging techniques                       │
-│    Skills: Process monitoring and system analysis                          │
+│ 🔧 Свалка (scrap): святилище сведений о системе                             │
+│    Как попасть: [нужно пройти испытания оружейной]                          │
+│    Чему научишься: узнавать всё о системе и искать ошибки                   │
+│    Умения: следить за процессами и изучать систему                          │
 │                                                                             │
 └─────────────────────────────────────────────────────────────────────────────┘
 
-VISUAL PATHWAY MAP:
-    Entrance → Cellar → Armoury → Chamber → Hidden Realms
-       ⭐        ⚡        🗡️        🏆         🎖️
+КАРТА ТРОП:
+    Вход → Подвал → Оружейная → Палата → Тайные земли
+     ⭐       ⚡         🗡️         🏆          🎖️
 
-Each path teaches **different aspects** of terminal mastery. Choose based on
-your interests and learning goals, or explore them all to become a true
-command-line champion!
+Каждая тропа учит **своему** волшебству терминала. Выбирай ту, что
+тебе интереснее, или пройди их все и стань настоящим чемпионом
+командной строки!
 
 ================================================================================
-*"In the depths of the cellar, sight becomes insight, and knowledge becomes power."*
-*~ Ancient Terminal Wisdom*
+*"В глубинах подвала зрение становится прозрением, а знание - силой."*
+*~ Древняя мудрость терминала*
 
-**The magic grows stronger within you, brave adventurer. Press onward!**
+**Магия растёт в тебе, храбрый искатель приключений. Вперёд!**
 ================================================================================

@@ -14,18 +14,18 @@
 #
 
 cat << EOF
-The old padlock features three dials, each adorned with a distinct
-symbol:
-  an amulet
-  a crown
-  a tombstone with the initials F.K. 
+На старом замке три колёсика с цифрами. На каждом нарисован
+свой знак:
+  амулет (amulet)
+  корона (crown)
+  надгробие с буквами Ф.К.
 
-The dials are worn and scratched, their numbers barely visible beneath
-layers of rust and grime. The intricate symbols, though faded, hint at
-the lock's connection to ancient, enigmatic lore.
+Колёсики потёрлись и поцарапались, цифры еле видны под ржавчиной
+и грязью. Знаки почти стёрлись, но ясно одно: этот замок хранит
+древнюю загадку.
 
 EOF
-printf "have you found the numbers? y/n  "
+printf "Ты нашёл все три числа? y/n  "
 
 read RESP
 
@@ -33,11 +33,11 @@ if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
 
 cat << EOF
 
-The old crumbling mausoleum stands silent and imposing, its weathered
-stone facade adorned with creeping ivy and shattered stained glass
-windows. The heavy, rusted padlock on the large, ornately carved wooden
-door glints faintly in the dim light as you prepare to enter, the ancient
-numbers you've gathered poised to reveal the secrets within.
+Перед тобой стоит старый склеп — молчаливый и величественный.
+Его каменные стены оплёл плющ, а цветные стёкла в окнах разбиты.
+Тяжёлый ржавый замок на большой резной деревянной двери тускло
+поблёскивает. Ты готовишься войти: древние числа, которые ты
+собрал, вот-вот откроют тайну склепа.
 
 EOF
 
@@ -46,15 +46,15 @@ EOF
        grep  --quiet --only-matching '7432' <<< $I; then
 
         cat << EOF
-As the padlock clatters to the ground, the mausoleum's door creaks open,
-revealing a dimly lit interior cloaked in dust and cobwebs.
+Щёлк! Замок с грохотом падает на землю, дверь склепа со скрипом
+открывается... Внутри полумрак, пыль и паутина.
 
 EOF
         mv .mausoleum mausoleum
     else
         cat << EOF
-One or more Numbers are wrong or missing in your Inventory.
-Remember, you can check your inventory with:
+Одного или нескольких чисел нет в твоём инвентаре — или они неверные.
+Напоминаю: заглянуть в инвентарь можно так:
 
 echo \$I
 
@@ -64,7 +64,7 @@ EOF
 
 else
     cat << EOF
-Continue your search for the numbers on the graveyard.
+Продолжай искать числа на кладбище.
 
 EOF
 

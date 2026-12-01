@@ -1,40 +1,41 @@
 
 ================================================================================
-                     THE NURSERY OF THE STILL DEAD
+                     ОРАНЖЕРЕЯ ЗАСОХШИХ РАСТЕНИЙ
 ================================================================================
 
-Once a thriving nursery filled with vibrant plants,
-this is now the Nursery of the Still Dead (it says so,
-in writing on the wall).
+Когда-то здесь был цветущий сад, полный ярких растений.
+А теперь это Оранжерея Засохших Растений (так написано
+прямо на стене).
 
-Withered roots snake across the floor, and the air
-carries the faint scent of dried herbs and old earth.
+По полу змеятся сухие корни, а в воздухе пахнет
+засушенными травами и старой землёй.
 
 ================================================================================
-                   SEARCHING IN DEPTH: find
+                   ИЩЕМ В ГЛУБИНЕ: find
 ================================================================================
 
-The 'find' command searches through directories recursively,
-revealing items hidden in rooms within rooms within rooms.
+Команда 'find' — это поисковое заклинание.  Она обходит
+все комнаты, и комнаты внутри комнат, и комнаты внутри
+тех комнат, и находит спрятанные там вещи.
 
-COMMAND                      PURPOSE
+КОМАНДА                      ЗАЧЕМ ОНА
 --------                     --------
-find . -name "scroll"        Find all scrolls below this room
-find . -type d               Find all rooms (directories) below
-find . -type f               Find all objects (files) below
+find . -name "scroll"        Найти все свитки ниже этой комнаты
+find . -type d               Найти все комнаты (папки) ниже
+find . -type f               Найти все предметы (файлы) ниже
 
-Try it now to discover what lies beneath the nursery:
+Попробуй прямо сейчас — узнай, что скрыто под оранжереей:
 
     $ find . -type f
 
-You may discover the laboratory hidden below...
+Может быть, ты найдёшь тайную лабораторию внизу...
 
 ================================================================================
-                       NAVIGATION
+                       КУДА ИДТИ
 ================================================================================
 
-    cd lab           Descend into the abandoned laboratory
-    cd ..            Return to the stronghold
-    pwd              Confirm your location
+    cd lab           Спуститься в заброшенную лабораторию
+    cd ..            Вернуться в крепость
+    pwd              Узнать, где ты сейчас
 
 ================================================================================

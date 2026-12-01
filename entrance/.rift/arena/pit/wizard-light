@@ -14,14 +14,14 @@
 #
 if [ -e wizard-dark ]; then
     cat << EOF
-The ancient wizard, Arnnisen the Gray, takes form before
-your very eyes. You have freed him, and now he fights by
-your side against the crawling chaos!
+Прямо у тебя на глазах появляется древний волшебник
+Арннисен Серый.  Ты освободил его, и теперь он сражается
+рядом с тобой против Ползучего Хаоса!
 
 EOF
 else
     cat << EOF
-You feel a presence.  It's probably just your imagination.
+Кажется, рядом кто-то есть...  Наверное, просто почудилось.
 
 EOF
 fi

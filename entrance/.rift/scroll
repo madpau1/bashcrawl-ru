@@ -1,81 +1,82 @@
 
 ================================================================================
-                    🌀 THE RIFT
+                    🌀 РАЗЛОМ (THE RIFT)
 ================================================================================
 
-You find yourself on a world not of this reality.
+Ты оказался в мире, которого не бывает в нашей реальности.
 
-The sky is red, mountains hang in the sky and
-trees are flames that form from smoke
-descending from the heavens.
+Небо здесь красное, горы парят прямо в воздухе,
+а деревья — это языки пламени. Они вырастают
+из дыма, который спускается с небес.
 
-You have entered the rift.
+Ты вошёл в Разлом (rift).
 
 ================================================================================
-                  ADVANCED CHALLENGES
+                  ИСПЫТАНИЯ ДЛЯ МАСТЕРОВ
 ================================================================================
 
-The rift is the domain of masters.  Everything you have
-learned — navigation, file viewing, variables, permissions,
-symlinks — will be tested here.
+Разлом — это владения настоящих мастеров. Всё, чему ты
+научился, — ходить по комнатам, читать файлы, хранить
+переменные, разбираться с правами и волшебными ярлыками
+(symlinks) — здесь пройдёт проверку.
 
-                   COMMAND CHAINING: Pipes & Logic
+                   ЦЕПОЧКИ КОМАНД: трубы и логика
 
-COMMAND                          PURPOSE
+КОМАНДА                          ЧТО ДЕЛАЕТ
 --------                         --------
-cmd1 | cmd2                      Pipe: output of cmd1 feeds into cmd2
-cmd1 && cmd2                     Run cmd2 only if cmd1 succeeds
-cmd1 ; cmd2                      Run both commands in sequence
-cmd1 || cmd2                     Run cmd2 only if cmd1 FAILS
+cmd1 | cmd2                      Труба: то, что выдала cmd1, течёт в cmd2
+cmd1 && cmd2                     cmd2 сработает, только если cmd1 УДАЛАСЬ
+cmd1 ; cmd2                      Выполнить обе команды по очереди
+cmd1 || cmd2                     cmd2 сработает, только если cmd1 НЕ УДАЛАСЬ
 
-EXAMPLES:
-    cat scroll | grep "rift"     Search this scroll for "rift"
-    ls -la && echo "Success"     List files, then print success
-    ls | wc -l                   Count items in a room
+ПРИМЕРЫ:
+    cat scroll | grep "rift"     Найти в этом свитке слово "rift"
+    ls -la && echo "Success"     Показать файлы, а потом написать Success
+    ls | wc -l                   Посчитать, сколько вещей в комнате
 
-                   RIFT CHALLENGES
+                   ИСПЫТАНИЯ РАЗЛОМА
 
-CHALLENGE 1: Count the items in this room
+ИСПЫТАНИЕ 1: Посчитай вещи в этой комнате
     ls | wc -l
 
-CHALLENGE 2: Find all scrolls below the rift
+ИСПЫТАНИЕ 2: Найди все свитки (scroll) ниже Разлома
     find . -name "scroll" | cat
 
-CHALLENGE 3: Search for hidden rooms
+ИСПЫТАНИЕ 3: Поищи спрятанные комнаты
     ls -laR | grep "^\."
 
-CHALLENGE 4: Check your readiness in one command
+ИСПЫТАНИЕ 4: Проверь одной командой, готов ли ты к бою
     echo "Inventory: $I" && echo "Health: $HP"
-COMMAND CHAINING:
-    cmd1 | cmd2          Pipe output of one command into another
-    cmd1 && cmd2         Run cmd2 only if cmd1 succeeds
-    cmd1 ; cmd2          Run both commands in sequence
+ЦЕПОЧКИ КОМАНД:
+    cmd1 | cmd2          Передать вывод одной команды в другую
+    cmd1 && cmd2         cmd2 сработает, только если cmd1 удалась
+    cmd1 ; cmd2          Выполнить обе команды по очереди
 
-EXAMPLE:
+ПРИМЕР:
     cat scroll | grep "rift"
     ls -la && echo "Success"
 
 ================================================================================
-                   PATHS IN THE RIFT
+                   ДОРОГИ РАЗЛОМА
 ================================================================================
 
-Two paths diverge in this alien landscape:
+В этом чужом краю две дороги расходятся в разные стороны:
 
-    arena/       The combat arena — boss encounters await
-                 Deep within lies the PIT and its guardians:
-                 Nyarlathotep and the Drummer
+    arena/       Боевая арена — здесь ждут главные чудища!
+                 В самой глубине — ЯМА (pit) и её стражи:
+                 Ньярлатхотеп (Nyarlathotep) и Барабанщик (Drummer)
 
-    spire/       A towering structure reaching into the red sky
-                 Climb to the mezzanine for a hidden elevator
-                 leading to a secret satellite station
+    spire/       Высокая башня-шпиль, которая тянется в красное небо.
+                 Поднимись на балкон (mezzanine) — там спрятан лифт,
+                 который везёт к секретной станции-спутнику
 
-Hidden rooms may lurk here as well.  Use ls -a to search.
+Здесь могут прятаться и тайные комнаты. Ищи их с помощью ls -a.
 
-NAVIGATION:
-    cd arena        Enter the combat arena
-    cd spire        Ascend the tower
-    cd ..           Return through the rift
+КУДА ИДТИ:
+    cd arena        Войти на боевую арену
+    cd spire        Подняться на башню
+    cd ..           Вернуться назад через Разлом
 
 ================================================================================
-*"Reality bends for those who command the terminal."*
+*"Реальность сгибается перед тем, кто повелевает терминалом."*
 ================================================================================

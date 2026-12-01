@@ -1,40 +1,43 @@
 
 ================================================================================
-                      THE COLUMBARIUM
+                      КОЛУМБАРИЙ
 ================================================================================
 
-Before you is the columbarium, a weathered stone structure
-adorned with carvings of angels and vines.  Rows of niches
-line its walls, some with long burnt-out candles, others
-with worn inscriptions and small tokens of remembrance.
+Перед тобой колумбарий — старая каменная стена, украшенная
+резными ангелами и виноградными лозами. В стене ряды маленьких
+ниш-окошек. В одних стоят давно погасшие свечи, на других —
+стёртые надписи и маленькие памятные подарки.
 
-Many have distinctive symbols on their front.  Maybe you
-can find one that is helpful.
+На многих нишах нарисованы особые знаки. Может, какой-то
+из них тебе поможет?
 
 ================================================================================
-                   CHALLENGE: touch & grep
+                   ИСПЫТАНИЕ: touch и grep
 ================================================================================
 
-If you think you have found the right niche, you can touch
-it with the following command:
+Если думаешь, что нашёл нужную нишу, прикоснись к ней
+вот такой командой:
 
-    touch <number of niche>
+    touch <номер ниши>
 
-This creates an empty file in the current room (directory).
-After you have created the file, try to "open" the niche:
+Команда touch создаёт пустой файл в этой комнате (папке).
+Когда файл появится, попробуй «открыть» нишу:
 
     ./open
 
-If you know a spell that helps you search, you can make it
-easier for yourself.  Try:
+Если знаешь заклинание для поиска, задача станет
+намного проще. Попробуй:
 
     cat niches
-    grep <pattern> niches
+    grep <слово> niches
+
+Подсказка: grep различает большие и маленькие буквы.
+Если добавить -i, он перестанет их различать.
 
 ================================================================================
-                       NAVIGATION
+                       КУДА ИДТИ
 ================================================================================
 
-    cd ..            Return to the graveyard
+    cd ..            Вернуться на кладбище
 
 ================================================================================

@@ -15,19 +15,19 @@
 
 if [ -e 15 ]; then
     cat << EOF
-You open the niche, revealing a hidden plaque with a number etched 
-into its surface. The quiet of the graveyard thickens as the number 
-**2712** emerges from the shadows.
+Ты открываешь нишу, а внутри — тайная табличка с вырезанным
+на ней числом. Тишина на кладбище становится ещё глубже, и из
+темноты проступает число **2712**.
 
-Remember the number by adding it to your inventory:
+Запомни это число — добавь его в свой инвентарь:
 
 export I=2712,\$I
 
 EOF
 else
     cat << EOF
-You haven't touched the right niche yet.
-Please try again.
+Ты ещё не прикоснулся к нужной нише.
+Попробуй ещё раз!
 EOF
 fi
 

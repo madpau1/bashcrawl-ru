@@ -1,130 +1,130 @@
 
 ################################################################################
-#                    🏰 THE CHAMBER OF SPIRITS                                #
+#                    🏰 ЗАЛ ДУХОВ                                             #
 ################################################################################
 
-ANCIENT WISDOM: The Power of Memory
+ДРЕВНЯЯ МУДРОСТЬ: Сила Памяти
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-You stand in a vast underground chamber lit by flickering
-blue torchlight.  Runes carved into the walls pulse with
-an otherworldly energy.  This is where adventurers learn
-the art of MEMORY — the ability to store and recall
-knowledge using the power of variables.
+Ты стоишь в огромном подземном зале. Его освещают
+мерцающие синие факелы. На стенах вырезаны руны, и они
+светятся таинственной силой. Здесь искатели приключений
+учатся искусству ПАМЯТИ — умению сохранять знания и
+вспоминать их с помощью переменных.
 
 ################################################################################
-#                     📜 ENVIRONMENT VARIABLES                                #
+#                     📜 ПЕРЕМЕННЫЕ ОКРУЖЕНИЯ                                 #
 ################################################################################
 
-In these catacombs, your memories are stored as VARIABLES.
-A variable is a named container that holds a value.
+В этих подземельях твоя память хранится в ПЕРЕМЕННЫХ.
+Переменная — это коробочка с именем, а внутри лежит значение.
 
 --------------------------------------------------------------------------------
-⚡ CREATING VARIABLES: export
+⚡ СОЗДАЁМ ПЕРЕМЕННЫЕ: export
 --------------------------------------------------------------------------------
 
-The export spell binds a value to a name, making it
-available throughout your adventure:
+Заклинание export привязывает значение к имени. После
+этого оно будет с тобой на протяжении всего приключения:
 
     export HP=15
 
-This creates a variable called HP with the value 15.
+Так появится переменная по имени HP, а в ней — число 15.
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ VARIABLE REFERENCE                                                         │
+│ ШПАРГАЛКА ПО ПЕРЕМЕННЫМ                                                    │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ COMMAND               │ PURPOSE              │ EXAMPLE                     │
-│ export VAR=value      │ Create a variable    │ export HP=15                │
-│ echo $VAR             │ Read a variable      │ echo $HP                    │
-│ export I=item,$I      │ Append to variable   │ export I=sword,$I           │
-│ let "VAR=VAR-5"       │ Do arithmetic        │ let "HP=HP-5"               │
-│ unset VAR             │ Forget a variable    │ unset HP                    │
+│ КОМАНДА               │ ЗАЧЕМ                │ ПРИМЕР                      │
+│ export VAR=value      │ Создать переменную   │ export HP=15                │
+│ echo $VAR             │ Прочитать переменную │ echo $HP                    │
+│ export I=item,$I      │ Добавить к ней       │ export I=sword,$I           │
+│ let "VAR=VAR-5"       │ Посчитать            │ let "HP=HP-5"               │
+│ unset VAR             │ Забыть переменную    │ unset HP                    │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 --------------------------------------------------------------------------------
-⚡ READING VARIABLES: echo
+⚡ ЧИТАЕМ ПЕРЕМЕННЫЕ: echo
 --------------------------------------------------------------------------------
 
-The echo spell speaks aloud whatever you tell it.
-When you prefix a variable name with $, echo reveals
-its contents:
+Заклинание echo громко произносит всё, что ты ему скажешь.
+Если поставить знак $ перед именем переменной, echo
+покажет, что лежит внутри:
 
     echo $HP
     echo $I
 
-Try it now:
+Попробуй прямо сейчас:
 
     echo $HP
 
-If nothing appears, you haven't set your HP yet!
-Go back to the armoury and drink the potion first.
+Ничего не появилось? Значит, ты ещё не задал свои HP!
+Вернись в оружейную (armoury) и сначала выпей зелье.
 
 --------------------------------------------------------------------------------
-⚡ YOUR INVENTORY: $I
+⚡ ТВОЯ СУМКА: $I
 --------------------------------------------------------------------------------
 
-Your inventory is stored in the variable I (for Inventory).
-Each treasure you collect gets added with a comma:
+Твоя сумка (инвентарь) хранится в переменной I (от Inventory).
+Каждое найденное сокровище добавляется через запятую:
 
     export I=coins,$I
 
-To check what you're carrying:
+Чтобы посмотреть, что у тебя с собой:
 
     echo $I
 
-You should see items like:  sword,amulet,
+Ты увидишь что-то вроде:  sword,amulet,
 
-If your inventory is empty, you may have missed treasures
-in earlier rooms.  Use cd .. to retrace your steps.
+Если сумка пустая, может, ты пропустил сокровища в
+прошлых комнатах. Вернись назад командой cd .. и поищи.
 
 --------------------------------------------------------------------------------
-⚡ ARITHMETIC: let
+⚡ СЧИТАЕМ: let
 --------------------------------------------------------------------------------
 
-The let spell performs calculations on your variables:
+Заклинание let умеет считать с твоими переменными:
 
-    let "HP=HP-5"       Subtract 5 from HP
-    let "HP=HP+10"      Add 10 to HP
-    let "HP=HP*2"       Double your HP
+    let "HP=HP-5"       Отнять 5 от HP
+    let "HP=HP+10"      Прибавить 10 к HP
+    let "HP=HP*2"       Удвоить HP
 
-After arithmetic, check the result:
+После подсчёта проверь, что получилось:
 
     echo $HP
 
 ################################################################################
-#                        ⚔️  CHALLENGE                                        #
+#                        ⚔️  ИСПЫТАНИЕ                                        #
 ################################################################################
 
-This chamber holds three encounters:
+В этом зале тебя ждут три встречи:
 
-    🗡️  statue*    — A guardian that tests your combat skills
-    💰  treasure*  — Riches guarded by the statue
-    🔮  spell*     — A portal-creating incantation
+    🗡️  statue*    — Страж, который проверит, как ты сражаешься
+    💰  treasure*  — Богатство, которое охраняет статуя
+    🔮  spell*     — Заклинание, открывающее портал
 
-RECOMMENDED ORDER:
-    1. Make sure you have a sword:  echo $I
-    2. Check your health:           echo $HP
-    3. Face the statue:             ./statue
-    4. Claim the treasure:          ./treasure
-    5. Learn the spell:             ./spell
+СОВЕТУЕМ ТАКОЙ ПОРЯДОК:
+    1. Проверь, есть ли у тебя меч:  echo $I
+    2. Проверь здоровье:             echo $HP
+    3. Сразись со статуей:           ./statue
+    4. Забери сокровище:             ./treasure
+    5. Выучи заклинание:             ./spell
 
-WARNING: The statue hits hard!  If your HP reaches 0,
-you will perish.  Make sure you drank the potion first.
+ОСТОРОЖНО: Статуя бьёт сильно! Если твои HP упадут до 0,
+ты погибнешь. Сначала обязательно выпей зелье.
 
 ################################################################################
-#                        🗺️  NAVIGATION                                      #
+#                        🗺️  КАРТА ПУТИ                                      #
 ################################################################################
 
-You have reached the deepest room on the main path.
+Ты дошёл до самой глубокой комнаты главного пути.
 
-    cd ..              Go back to the armoury
-    cd ../..           Go back to the cellar
-    cd ../../..        Return to the entrance
-    pwd                Show your current location
+    cd ..              Назад в оружейную (armoury)
+    cd ../..           Назад в подвал (cellar)
+    cd ../../..        Вернуться ко входу (entrance)
+    pwd                Показать, где ты сейчас
 
-Once you've completed this chamber, explore the entrance
-for hidden rooms that your treasures may have unlocked.
-Try:  ls -la ../../..
+Когда пройдёшь этот зал, осмотри вход (entrance): твои
+сокровища могли открыть там тайные комнаты.
+Попробуй:  ls -la ../../..
 
 ################################################################################
 

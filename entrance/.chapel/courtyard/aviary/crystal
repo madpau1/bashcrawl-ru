@@ -16,20 +16,20 @@ ITEM=crystal
 
 if ! grep --quiet "$ITEM" <<<"$I" ; then
     cat << EOF
-A white crystal, forged by the Queen of Winter, on the
-frosty ground.
+На замёрзшей земле сверкает белый кристалл (crystal).
+Его выковала сама Зимняя Королева!
 
-You can prefix this item to your inventory:
+Можешь положить его в свою сумку (инвентарь):
 
 I=$ITEM,\$I
 
-Remember, you can check your inventory:
+Помни: заглянуть в сумку можно так:
 
 echo \$I
 
 EOF
 else
-    echo "The crystal has already been taken"
+    echo "Кристалл уже забрали"
 fi
 #
 #

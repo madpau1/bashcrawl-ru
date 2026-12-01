@@ -15,57 +15,57 @@
 
 if ! [ -L portal ]; then
     cat << EOF
-Runes, the language of the ancient mystics that once ruled
-this land, are inscribed upon the western wall.
+На западной стене вырезаны руны. Это язык древних
+волшебников, которые когда-то правили этой землёй.
 
 EOF
-    printf "Do you want to read them? y/n  "
+    printf "Прочитаешь их? y/n  "
     read RESP
 
     if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
         cat << EOF
-You recall the lessons of Caitlyn the Green, who taught you
-these ancient letters.
+Ты вспоминаешь уроки Кейтлин Зелёной. Это она научила
+тебя этим древним буквам.
 
-The runes are instructions on how to summon a PORTAL — a
-magickal shortcut to a distant room.
+Руны рассказывают, как вызвать ПОРТАЛ — волшебный
+короткий путь в далёкую комнату.
 
-In the terminal, this is called a SYMBOLIC LINK (symlink).
-A symlink is a special file that points to another location,
-like a portal that teleports you somewhere else.
+В терминале такой портал называется СИМВОЛИЧЕСКАЯ ССЫЛКА
+(symlink). Это особый файл, который указывает на другое
+место. Шагнул в него — и ты уже там!
 
-The command to create one is:
+Портал создаётся такой командой:
 
     ln -s TARGET LINKNAME
 
-  TARGET   = where the portal LEADS (the destination)
-  LINKNAME = what you call the portal here
+  TARGET   = куда ВЕДЁТ портал (место назначения)
+  LINKNAME = как ты назовёшь портал здесь
 
-To create a portal from this chamber to the hall:
+Чтобы открыть портал из этого зала в большой зал (hall):
 
     ln -fs ../../../chapel/courtyard/aviary/hall portal
 
-Once created, walk through it like any other door:
+Когда портал появится, входи в него, как в обычную дверь:
 
     cd portal
 
-To learn more about symlinks, visit the SCRAP room
-(accessible from the entrance).
+Хочешь узнать о порталах больше? Загляни в комнату
+SCRAP (в неё можно попасть от входа, entrance).
 
 EOF
     else
         cat << EOF
-You decide it is probably best to leave magickal
-inscriptions as they are.
+Ты решаешь, что волшебные надписи лучше не трогать.
+Пусть остаются как есть.
 
 EOF
     fi
 else
     cat << EOF
-The invoked portal is still there, wide open as it has been
-since its first appearance.
+Вызванный портал всё ещё здесь. Он широко открыт,
+как и в тот миг, когда появился впервые.
 
-You can go through it just like any other door :
+Входи в него, как в обычную дверь:
 
 cd portal
 

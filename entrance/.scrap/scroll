@@ -1,59 +1,60 @@
 
 ================================================================================
-                          THE SCRAP HEAP
+                          КУЧА ХЛАМА
 ================================================================================
 
-You enter a dusty alcove littered with discarded parchments
-and broken tools.  Among the debris, you find an ancient
-note scratched into the stone wall:
+Ты заходишь в пыльную нишу.  Тут повсюду валяются старые
+пергаменты и сломанные инструменты.  А среди мусора на
+каменной стене нацарапана древняя надпись:
 
-"Descend, bold traveller, into the dungeons of POSIX
- which the shadow of Scartaris touches, and you will
- learn the magickal incantations of the Wildebeest."
+"Спустись, храбрый путник, в подземелья POSIX,
+ которых касается тень Скартариса, и ты узнаешь
+ волшебные заклинания Антилопы Гну."
 
 --------------------------------------------------------------------------------
-                     SYMLINK SPELL: ln -s
+                     ЗАКЛИНАНИЕ ПОРТАЛА: ln -s
 --------------------------------------------------------------------------------
 
-A symlink is a magickal portal — a shortcut that points
-to another location without moving the original.
+Символическая ссылка (symlink) — это волшебный портал.
+Это ярлык, который ведёт в другое место, а сам предмет
+при этом остаётся там, где был.
 
-CREATING A PORTAL:
+КАК СОЗДАТЬ ПОРТАЛ:
 
-    ln -s TARGET LINK_NAME
+    ln -s КУДА_ВЕДЁТ ИМЯ_ПОРТАЛА
 
-EXAMPLE — Create a portal to a hidden rift:
+ПРИМЕР — портал в тайный Разлом (rift):
 
-    From the entrance:
+    Если ты у входа (entrance):
         ln -s .rift portal
 
-    From the chamber:
+    Если ты в зале (chamber):
         ln -s ../../../../.rift portal
 
-Once created, you can walk through the portal:
+Когда портал готов, через него можно пройти:
 
     cd portal
 
-NOTE: The portal points to where something IS, not where
-you want it to BE.  If the target path is wrong, the portal
-leads nowhere.
+ВАЖНО: портал указывает туда, где что-то ЕСТЬ, а не туда,
+где тебе хочется, чтобы оно БЫЛО.  Если путь неправильный,
+портал никуда не приведёт.
 
-CHECK IF SOMETHING IS A PORTAL:
+КАК УЗНАТЬ, ЧТО ЭТО ПОРТАЛ:
 
     ls -l
 
-    Symlinks appear as:  portal -> .rift
+    Порталы выглядят вот так:  portal -> .rift
 
-REMOVE A PORTAL:
+КАК УБРАТЬ ПОРТАЛ:
 
     rm portal
 
-    This removes the link, NOT the destination!
+    Так исчезнет только ссылка, а НЕ то место, куда она вела!
 
 --------------------------------------------------------------------------------
-              "I have done this, in the place of the
-               singing flame."
-                     — Arnnisen the Gray
+              "Я сделал это там, где поёт
+               волшебное пламя."
+                     — Арннисен Серый
 --------------------------------------------------------------------------------
 
 ================================================================================

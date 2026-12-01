@@ -13,19 +13,21 @@
 # We're happy to provide hints.
 #
 cat << 'EOF'
-As you hastily scan the room, your gaze falls upon a tattered,
-ancient scroll partially protruding from beneath a crumbled
-chest. Ignoring the other trinkets, you pull it free, revealing
-faded runes scratched onto the fragile parchment. Unfurling the
-scroll, you recognize it as a spell of aid:
+Ты быстро оглядываешь комнату. И вдруг замечаешь старый
+рваный свиток! Он торчит из-под развалившегося сундука.
+Ты не смотришь на другие безделушки и вытаскиваешь его.
+На хрупком пергаменте видны выцветшие руны. Ты разворачиваешь
+свиток и понимаешь: это заклинание-помощник!
 
-In decayed rooms where shadows stay,
-'uniq' will charm the clones away.
+Где тени в старом склепе живут,
+'uniq' всех двойников прогонит тут.
 
-You can combine spells (commands) with a pipe (|) character.
-The "uniq" command omits repeated lines.
-Sort the room, and then pipe its output
-to "uniq" for a short list. Try the incantation:
+Заклинания (команды) можно соединять трубой (|).
+Труба передаёт то, что выдала одна команда, в другую.
+Команда "uniq" убирает одинаковые строки, идущие подряд.
+Сначала отсортируй комнату (sort), а потом передай
+результат в "uniq" — и получишь короткий список.
+Произнеси заклинание:
 
 sort room | uniq
 EOF

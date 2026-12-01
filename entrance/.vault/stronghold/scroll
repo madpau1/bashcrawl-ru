@@ -1,52 +1,52 @@
 
 ================================================================================
-                    THE STRONGHOLD
+                    КРЕПОСТЬ
 ================================================================================
 
-There is a fine gold goblet at the center of a
-runic triangle on the floor.
+Посреди комнаты, в рунном треугольнике на полу,
+стоит красивый золотой кубок (goblet).
 
-You try to take the goblet, but your hand
-passes through it as if it were illusory.
+Ты пытаешься взять кубок, но рука проходит
+сквозь него, будто он сделан из тумана.
 
-You notice a glowing orb, labeled orb1, in one
-corner of the triangle.  The other points of the
-triangle are labeled orb2 and orb3, but the orbs
-have long since been stolen by tomb raiders.
+В одном углу треугольника светится волшебный
+шар с надписью orb1.  Другие углы подписаны
+orb2 и orb3, но эти шары давным-давно утащили
+расхитители гробниц.
 
-Perhaps adding more orbs would free the goblet's
-material form.
+Может быть, если вернуть недостающие шары,
+кубок снова станет настоящим?
 
 ================================================================================
-                   COPYING OBJECTS: cp
+                   КОПИРУЕМ ПРЕДМЕТЫ: cp
 ================================================================================
 
-You remember a spell your magick teacher,
-Caitlin the Green, taught you long ago:
-a spell to COPY and name objects.
+Ты вспоминаешь заклинание, которому тебя давным-давно
+научила твоя учительница магии, Кейтлин Зелёная:
+заклинание, которое КОПИРУЕТ предметы и даёт им имена.
 
-The 'cp' command duplicates a file:
+Команда 'cp' делает копию файла — как волшебный двойник:
 
-    cp SOURCE DESTINATION
+    cp ОТКУДА КУДА
 
-To create the missing orbs, copy the existing one:
+Чтобы создать недостающие шары, скопируй тот, что есть:
 
     cp orb1 orb2
     cp orb1 orb3
 
-Verify your work:
+Проверь, что получилось:
 
     ls -F
 
-Once all three orbs are in place, try the goblet:
+Когда все три шара будут на месте, попробуй кубок:
 
     ./goblet
 
 ================================================================================
-                       NAVIGATION
+                       КУДА ИДТИ
 ================================================================================
 
-    cd nursery       Enter the nursery beyond
-    cd ..            Return to the vault
+    cd nursery       Войти в оранжерею (nursery) за крепостью
+    cd ..            Вернуться в хранилище
 
 ================================================================================

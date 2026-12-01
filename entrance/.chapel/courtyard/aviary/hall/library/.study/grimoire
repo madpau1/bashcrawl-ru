@@ -23,17 +23,17 @@ GAME_ROOT="$(cd "$(dirname "$0")/../../../../../../../" 2>/dev/null && pwd)"
 # finds the grimoire's pages stuck together. Plain text only; nothing written.
 _study_dir="$(basename "$(cd "$(dirname "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd)")"
 _sealed_need=""
-grep --quiet amulet <<< "$I" 2>/dev/null || _sealed_need="the amulet"
+grep --quiet amulet <<< "$I" 2>/dev/null || _sealed_need="амулет (amulet)"
 if ! grep --quiet coins <<< "$I" 2>/dev/null; then
-    [ -n "$_sealed_need" ] && _sealed_need="$_sealed_need and "
-    _sealed_need="${_sealed_need}the coins"
+    [ -n "$_sealed_need" ] && _sealed_need="$_sealed_need и "
+    _sealed_need="${_sealed_need}монеты (coins)"
 fi
 if [ "$_study_dir" = ".study" ] || [ -n "$_sealed_need" ]; then
     echo
-    echo "The grimoire's pages are sealed shut. This study is still hidden"
-    echo "behind the library bookshelf."
-    [ -n "$_sealed_need" ] && echo "You still need $_sealed_need."
-    echo "Read the tome in the library (cd .. && ./tome) to open the passage."
+    echo "Страницы гримуара намертво склеены. Этот кабинет всё ещё спрятан"
+    echo "за книжной полкой в библиотеке."
+    [ -n "$_sealed_need" ] && echo "Тебе ещё нужны: $_sealed_need."
+    echo "Прочитай фолиант в библиотеке (cd .. && ./tome), чтобы открыть проход."
     echo
     # shellcheck disable=SC2317
     return 0 2>/dev/null || exit 0
@@ -41,11 +41,11 @@ fi
 
 echo
 if grep --quiet grimoire <<< "$I" 2>/dev/null; then
-    echo "You have already absorbed the grimoire's knowledge."
+    echo "Ты уже впитал всю мудрость гримуара."
     echo
     if [ -L portal ]; then
         cat << EOF
-The shimmering portal to the Scriptorium remains open.
+Мерцающий портал в Скрипторий всё ещё открыт.
 
     cd portal
 
@@ -55,54 +55,54 @@ EOF
 fi
 
 cat << EOF
-You open the grimoire.  Ancient diagrams spring to life on
-the pages — shell functions, argument passing, command
-composition.  The knowledge flows into your mind.
+Ты открываешь гримуар. Древние схемы оживают прямо на
+страницах: функции оболочки, передача аргументов,
+соединение команд. Знания так и текут тебе в голову!
 
-As you read the final page, the air in the study shimmers.
-A glowing PORTAL appears against the far wall, revealing a
-vast chamber beyond — the SCRIPTORIUM, where the very source
-of the help system is written.
+Ты дочитываешь последнюю страницу — и воздух в кабинете
+начинает мерцать. На дальней стене появляется светящийся
+ПОРТАЛ (portal). За ним — огромный зал, СКРИПТОРИЙ.
+Там пишутся заклинания самого помощника Bashcrawl.
 
 EOF
 
 # Create the portal symlink to the help source directory
 if [ -L portal ]; then
-    echo "The portal is already open."
+    echo "Портал уже открыт."
 else
     ln -fs "$GAME_ROOT/src/help" portal 2>/dev/null
     if [ -L portal ]; then
         cat << EOF
-A ripple of energy passes through the room as the portal
-stabilizes.
+По комнате пробегает волна волшебной силы —
+портал готов!
 
 EOF
     else
         cat << EOF
-The portal flickers but fails to form.  Strange...
+Портал мигает, но так и не открывается. Странно...
 
-(Could not create symlink.  You can visit the help source
- directly at: $GAME_ROOT/src/help )
+(Не получилось создать ярлык-ссылку (symlink). Но можно
+ сходить к источнику помощника напрямую: $GAME_ROOT/src/help )
 
 EOF
     fi
 fi
 
 cat << EOF
-To step through the portal:
+Чтобы шагнуть в портал:
 
     cd portal
 
-To add the grimoire to your inventory:
+Чтобы положить гримуар (grimoire) в мешок:
 
     export I=grimoire,\$I
 
-To activate the Bashcrawl 'bc' command:
+Чтобы включить команду Bashcrawl 'bc':
 
     bc () { bash $GAME_ROOT/help.sh "\$@"; }
     export -f bc
 
-Or, to permanently activate the full help system:
+Или, чтобы включить всего помощника целиком:
 
     source $GAME_ROOT/src/help/init_help.sh
 

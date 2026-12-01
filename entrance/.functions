@@ -26,8 +26,8 @@ CORPSE=\$(basename \$0)
 echo
 if [ ! -e .\$CORPSE.looted ]; then
     cat << EOF
-You see the corpse of a slain adventurer on the floor of the
-dungeon.  You find the following items on the corpse:
+На полу подземелья лежит павший искатель приключений.
+У него в сумке ты находишь вот такие вещи:
 
 ${I}
 
@@ -35,7 +35,7 @@ EOF
 
     touch .\$CORPSE.looted
 else
-    echo "This corpse has already been looted."
+    echo "Эту сумку уже кто-то обыскал."
     echo
 fi
 
@@ -49,19 +49,19 @@ EOF2
     cat << EOF
 
 ================================================================================
-                         YOU HAVE PERISHED
+                         ТЫ ПАЛ В БОЮ
 ================================================================================
 
-Your adventure has come to an end.  A corpse bearing your
-belongings now lies on the dungeon floor.
+Твоё приключение закончилось.  Но не грусти!  Твои вещи
+остались лежать на полу подземелья — их можно забрать.
 
-TO START OVER:
-    1. Navigate to the entrance:  cd entrance
-       (or just keep pressing:    cd ..    until you get there)
-    2. Reset your variables:      unset I HP
-    3. Read the scroll again:     cat scroll
+КАК НАЧАТЬ ЗАНОВО:
+    1. Дойди до входа:            cd entrance
+       (или повторяй:             cd ..    пока не придёшь)
+    2. Сбрось переменные:         unset I HP
+    3. Снова прочитай свиток:     cat scroll
 
-Your corpse ($CORPSE) can be looted by running:  ./$CORPSE
+Забрать свои вещи ($CORPSE) можно командой:  ./$CORPSE
 
 ================================================================================
 EOF
@@ -87,6 +87,6 @@ help() {
     elif [[ -f "${root}src/help/bashcrawl_help.sh" ]]; then
         bash "${root}src/help/bashcrawl_help.sh" "$@"
     else
-        echo "Help system not available. Try: cat scroll"
+        echo "Справка сейчас недоступна. Попробуй: cat scroll"
     fi
 }

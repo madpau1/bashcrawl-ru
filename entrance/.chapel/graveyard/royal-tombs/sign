@@ -1,13 +1,13 @@
-# 
-# Visitor, heed this sign:
-# 
-# Within these tombs lies magic old,
-# A spell of aid for your travail.
-# Speak the words, be brave and bold,
-# And guidance shall your path unveil.
 #
-# grep King royals 
+# Путник, прочти эту табличку:
 #
-# This spell lists only the lines that contain "King"
-# from the file "royals"
+# В гробницах этих магия живёт —
+# Она в беде тебе поможет.
+# Скажи слова, смелей вперёд,
+# И путь найти подсказка сможет.
+#
+# grep King royals
+#
+# Это заклинание покажет только те строки из файла
+# "royals", в которых есть слово "King" (король)
 

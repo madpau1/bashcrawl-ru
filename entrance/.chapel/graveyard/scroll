@@ -1,48 +1,48 @@
 
 ================================================================================
-                        THE GRAVEYARD
+                        СТАРОЕ КЛАДБИЩЕ
 ================================================================================
 
-The graveyard is a haunting place, shrouded in mist and silence.
+Кладбище окутано туманом и тишиной. Тут немножко жутко.
 
-Rusted iron gates creak in the cold wind, leading to a field of
-weathered tombstones, some cracked and others half-hidden by ivy.
+Ржавые железные ворота скрипят на холодном ветру. За ними —
+поле старых надгробий: одни треснули, другие почти спрятались
+под плющом.
 
-Twisted, barren trees loom over the field, with branches like
-skeletal fingers reaching toward a perpetually overcast sky.
-The air is thick with the scent of damp earth and decay.
-Every footstep on the gravel path seems to echo in
-the oppressive stillness.
+Над полем склонились кривые голые деревья. Их ветки похожи
+на костлявые пальцы, которые тянутся к серому-серому небу.
+Пахнет сырой землёй и прелыми листьями. Каждый шаг
+по дорожке из гравия гулко разносится в тишине.
 
-A dark and crumbling mausoleum stands ominously in the
-centre, its door secured with an old rusty padlock.
+А в самом центре стоит тёмный, полуразвалившийся склеп.
+Его дверь заперта на старый ржавый навесной замок (padlock).
 
 ================================================================================
-                   HIDDEN FILES: ls -a
+                   СПРЯТАННЫЕ ФАЙЛЫ: ls -a
 ================================================================================
 
-Not everything in the graveyard is visible.  Some things
-are hidden — their names begin with a dot (.)
+Не всё на кладбище видно с первого взгляда. Некоторые
+вещи спрятаны — их имена начинаются с точки (.)
 
-To see ALL items, including hidden ones:
+Чтобы увидеть ВСЁ, даже спрятанное, введи:
 
     $ ls -a
 
-Try it now.  Can you find the hidden mausoleum?
+Попробуй! Сможешь найти тайный склеп (mausoleum)?
 
-Hidden files and directories are common in the terminal:
-    .bashrc        Your shell configuration
-    .ssh/          Secure shell keys
-    .git/          Version control data
+В терминале спрятанные файлы и папки встречаются часто:
+    .bashrc        Настройки твоей командной оболочки
+    .ssh/          Секретные ключи для безопасного входа
+    .git/          Данные, где хранится история изменений
 
 ================================================================================
-                       NAVIGATION
+                       КУДА ИДТИ
 ================================================================================
 
-    cd columbarium       Enter the wall of niches
-    cd lower-quadrant    Visit the modest graves
-    cd royal-tombs       Explore the royal burial ground
-    cd .mausoleum        Enter the hidden mausoleum (use ls -a to find it!)
-    cd ..                Return to the chapel
+    cd columbarium       Подойти к стене с нишами (колумбарий)
+    cd lower-quadrant    Навестить скромные могилы в низине
+    cd royal-tombs       Осмотреть королевские гробницы
+    cd .mausoleum        Войти в тайный склеп (найди его через ls -a!)
+    cd ..                Вернуться в часовню
 
 ================================================================================

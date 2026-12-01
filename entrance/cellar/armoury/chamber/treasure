@@ -15,21 +15,21 @@
 echo
 if ! grep  --quiet --only-matching coins <<< $I; then
     cat << EOF
-You have found a stash of **coins**!  They are old and worn
-with age,  but they still gleam in the magickal light
-emanating from your eyes.
+Ты нашёл тайник с монетами (**coins**)! Они старые и
+потёртые, но всё ещё блестят в волшебном свете,
+который льётся из твоих глаз.
 
-Prefix this item to your inventory:
+Положи монеты в свою сумку (инвентарь):
 
 export I=coins,\$I
 
-Remember, you can check your inventory:
+Помни: заглянуть в сумку можно так:
 
 echo \$I
 
 EOF
 else
-    echo "This treasure has already been taken."
+    echo "Это сокровище уже забрали."
     echo
 fi
 

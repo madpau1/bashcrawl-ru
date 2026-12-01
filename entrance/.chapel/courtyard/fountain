@@ -14,11 +14,11 @@
 #
 damage() {
     cat << EOF
-You try to resist, but you cannot.  You dip your hand into
-the fountain,  and you feel your skin burning.  The pain
-snaps you out of your trance and you only suffer -2 HP.
+Ты стараешься удержаться, но не можешь. Рука сама опускается
+в фонтан, и кожу больно щиплет! Боль будит тебя от чар,
+и ты теряешь всего 2 очка здоровья (-2 HP).
 
-Remember to deduct 2 points from your HP variable:
+Не забудь отнять 2 очка от переменной здоровья HP:
 
 let "HP=HP-2"
 
@@ -28,19 +28,19 @@ EOF
 
 CURSE=`find .. -type f -name ".curse"`
 
-printf "Do you want to approach the fountain? y/n  "
+printf "Подойти к фонтану? Нажми y (да) или n (нет):  "
 read RESP
 
 if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
     cat << EOF
-The waters sparkle in the light of your gaze.  You feel
-drawn to it.
+Вода сверкает и переливается, как только ты на неё
+смотришь. Тебя так и тянет подойти поближе...
 
 EOF
     if [ x$CURSE = "x" ]; then
         cat << EOF
-But you suddenly feel strength to turn away.  You hear a
-sigh from the altar in the chapel.
+Но вдруг в тебе просыпается сила, и ты отворачиваешься!
+Из часовни, со стороны алтаря, доносится тихий вздох.
 
 EOF
    else

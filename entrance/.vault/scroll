@@ -1,61 +1,64 @@
 
 ================================================================================
-                    💰 THE VAULT OF MEMORY
+                    💰 ХРАНИЛИЩЕ ПАМЯТИ
 ================================================================================
 
-You have entered an asymmetric room with shards of glass
-arranged along the floor in haphazard patterns.
+Ты вошёл в кривую-прекривую комнату.  По всему полу
+как попало разбросаны осколки стекла.
 
-As you move past them, they each appear to turn slightly,
-as if watching you go.
+Когда ты проходишь мимо, осколки чуть-чуть
+поворачиваются, будто смотрят тебе вслед.
 
-On the wall is a picture of two goblets:
-one glows brightly,
-the other shines darkly.
+На стене висит картина с двумя кубками:
+один сияет ярким светом,
+другой мерцает тёмным блеском.
 
 ================================================================================
-                  ENVIRONMENT VARIABLES
+                  ПЕРЕМЕННЫЕ ОКРУЖЕНИЯ
 ================================================================================
 
-The vault teaches the art of MEMORY — storing knowledge
-in variables that persist throughout your adventure.
+Хранилище учит искусству ПАМЯТИ.  Переменная — это
+волшебная шкатулка с именем: положи в неё что-нибудь,
+и она будет помнить это всё твоё приключение.
 
-COMMAND                  PURPOSE
+КОМАНДА                  ЗАЧЕМ ОНА
 --------                 --------
-export VAR=value         Store a value in memory
-echo $VAR                Recall a stored value
-export I=item,$I         Add an item to your inventory
-echo $I                  Check your inventory
-let "HP=HP-5"            Perform arithmetic on variables
-unset VAR                Forget a variable
+export VAR=value         Положить значение в память
+echo $VAR                Вспомнить, что лежит в памяти
+export I=item,$I         Добавить предмет в сумку
+echo $I                  Заглянуть в сумку
+let "HP=HP-5"            Посчитать что-то с переменными
+unset VAR                Забыть переменную
 
 ================================================================================
-                   THE GLASS GUARDIAN
+                   СТЕКЛЯННЫЙ СТРАЖ
 ================================================================================
 
-The shards of glass on the floor are not mere decoration.
-They form a guardian — an interactive encounter.
+Осколки на полу лежат тут не для красоты.
+Вместе они — стеклянный страж.  С ним можно поговорить!
 
-    ./glass              Face the glass guardian
+    ./glass              Встретиться со стеклянным стражем
 
-Be prepared: you may need items from earlier rooms.
+Будь готов: тебе могут понадобиться вещи
+из прошлых комнат.
 
 ================================================================================
-                    DEEPER PATHS
+                    ПУТЬ ВГЛУБЬ
 ================================================================================
 
-Beyond the glass lies the stronghold, where the legendary
-goblet awaits. The goblet is said to unlock passages to
-realms beyond mortal comprehension.
+За стеклом находится крепость (stronghold), где ждёт
+легендарный кубок (goblet).  Говорят, этот кубок
+открывает проходы в миры, о которых простые люди
+даже не мечтали.
 
-    stronghold/     The heart of the vault (contains the goblet)
+    stronghold/     Сердце хранилища (тут спрятан кубок)
 
-The stronghold branches further:
-    nursery/        A garden of growing knowledge
-    lab/            An alchemy room (beware the ghost!)
+Из крепости ведут ещё пути:
+    nursery/        Сад, где растут знания
+    lab/            Комната алхимика (берегись призрака!)
 
-NAVIGATION:
-    cd stronghold   Venture deeper into the vault
-    cd ..           Return to the entrance
+КУДА ИДТИ:
+    cd stronghold   Пойти глубже в хранилище
+    cd ..           Вернуться ко входу
 
 ================================================================================

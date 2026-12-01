@@ -62,31 +62,31 @@ countup () {
 
 if grep --quiet UP .direction; then
     cat << EOF
-You hear a slight whirring, and feel a heaviness at your
-feet, with a vague, disquieting sense of motion.
+Ты слышишь тихое жужжание, и ноги вдруг становятся
+тяжёлыми. Кажется, ты куда-то едешь... Немножко жутко!
 
-A magickal display reads:
+Волшебное табло показывает:
 
 EOF
     countup
     cat << EOF
 
-The doors slide open, with nothing but darkness beyond.
+Двери разъезжаются в стороны. А за ними только темнота.
 
 EOF
     echo "DOWN" > .direction
     ln -sf .satellite door && \
         sleep 10 && \
-        echo "The doors slide closed." && \
+        echo "Двери с шорохом закрываются." && \
         rm door &> /dev/null && \
     echo "DOWN" > .direction &
     echo
 else
     cat << EOF
-You hear a slight whirring, and feel a lightness at your
-feet, with a vague, disquieting sense of motion.
+Ты слышишь тихое жужжание, и ноги вдруг становятся
+лёгкими. Кажется, ты куда-то едешь... Немножко жутко!
 
-A magickal display reads:
+Волшебное табло показывает:
 
 EOF
     countdown
@@ -94,12 +94,12 @@ EOF
     echo
     echo "UP" > .direction &
     cat << EOF
-The doors slide open, with nothing but darkness beyond.
+Двери разъезжаются в стороны. А за ними только темнота.
 
 EOF
     ln -sf .. door && \
         sleep 10 && \
-        echo "The doors slide closed." && \
+        echo "Двери с шорохом закрываются." && \
         rm door &> /dev/null &
     echo
 fi

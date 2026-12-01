@@ -1,42 +1,41 @@
 
 ================================================================================
-                       THE FROST-BITTEN AVIARY
+                       ЛЕДЯНОЙ ПТИЧНИК
 ================================================================================
 
-You enter a room that has been magickally frost-bitten.
+Ты входишь в комнату, которую кто-то заколдовал морозом.
 
-Snow and frost covers the ground, an icy pond leading perhaps
-to an underground lake or to the outside, is in the far corner.
+Пол покрыт снегом и инеем. В дальнем углу — замёрзший пруд.
+Может, он ведёт к подземному озеру, а может, наружу?
 
-A few small black and white birds waddle around the room,
-taking no notice of you.
-
-================================================================================
-                   TAB COMPLETION: A Powerful Shortcut
-================================================================================
-
-A wise adventurer does not type every letter of every word.
-
-Press the TAB key after typing the first few letters of a
-file or directory name, and the terminal will complete it
-for you.
-
-TRY IT NOW:
-    Type:  cd h
-    Then press TAB.
-
-The terminal should complete it to:  cd hall
-
-This works everywhere in the terminal — for file names,
-directory names, and even some commands.  If there are
-multiple matches, press TAB twice to see all options.
+По комнате вперевалочку ходят маленькие чёрно-белые птицы.
+На тебя они совсем не обращают внимания.
 
 ================================================================================
-                       NAVIGATION
+                   TAB: волшебная клавиша-подсказка
 ================================================================================
 
-    cd hall          Enter the darkened hall ahead
-    cd ..            Return to the courtyard
-    pwd              Confirm your location
+Мудрый путешественник не печатает каждую букву каждого слова.
+
+Набери первые буквы имени файла или папки и нажми
+клавишу TAB — терминал сам допишет остальное!
+
+ПОПРОБУЙ:
+    Набери:  cd h
+    Потом нажми TAB.
+
+Терминал должен дописать:  cd hall
+
+Это работает везде в терминале — с именами файлов,
+папок и даже некоторых команд. Если подходит несколько
+вариантов, нажми TAB два раза — и увидишь их все.
+
+================================================================================
+                       КУДА ИДТИ
+================================================================================
+
+    cd hall          Войти в тёмный зал (hall) впереди
+    cd ..            Вернуться во двор
+    pwd              Проверить, где ты сейчас
 
 ================================================================================

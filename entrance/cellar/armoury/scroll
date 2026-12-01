@@ -1,145 +1,145 @@
 
 ################################################################################
-#                  🗡️  THE GRAND ARMOURY                                      #
-#             Mastering Execution and Permissions                              #
+#                  🗡️  ВЕЛИКАЯ ОРУЖЕЙНАЯ                                      #
+#             Учимся запускать программы и давать права                        #
 ################################################################################
 
-ANCIENT WISDOM: The Art of Execution
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ДРЕВНЯЯ МУДРОСТЬ: Искусство запуска
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The metallic clang of weapons echoes through the chamber
-as you enter the armoury.  Ancient weapons, magickal potions,
-and mystical treasures await those brave enough to master
-the art of EXECUTABLE COMBAT.
+Ты входишь в оружейную (armoury), и по залу разносится звон
+металла. Старинное оружие, волшебные зелья и таинственные
+сокровища ждут тех смельчаков, кто освоит БОЕВОЕ ИСКУССТВО
+ЗАПУСКА (EXECUTABLE COMBAT).
 
-Items that end with * when you run  ls -F  are executable
-encounters — programs and scripts you can activate.
+Если после команды  ls -F  у имени стоит звёздочка *, это
+программа-встреча (executable). Её можно запустить!
 
 ################################################################################
-#                     ⚡ RUNNING EXECUTABLES                                  #
+#                     ⚡ КАК ЗАПУСКАТЬ ПРОГРАММЫ                              #
 ################################################################################
 
-To activate an executable, use the dot-slash incantation:
+Чтобы запустить программу, произнеси заклинание «точка-косая черта»:
 
-    ./treasure        Activate the treasure chest
-    ./potion          Consume a magickal potion
+    ./treasure        Открыть сундук с сокровищем
+    ./potion          Выпить волшебное зелье
 
-THE DOT-SLASH EXPLAINED:
-    .   = "right here" (current directory)
-    /   = path separator
-    ./  = "run the thing HERE, not some other command"
+ЧТО ЗНАЧИТ ТОЧКА-КОСАЯ ЧЕРТА:
+    .   = "прямо здесь" (в этой папке)
+    /   = разделитель в пути
+    ./  = "запусти то, что лежит ЗДЕСЬ, а не какую-то другую команду"
 
-Without the dot-slash, the shell looks for system commands
-instead of local files.  Always use  ./  for local scripts.
-
---------------------------------------------------------------------------------
-⚡ RELATIVE vs ABSOLUTE PATHS
---------------------------------------------------------------------------------
-
-RELATIVE PATHS (from where you stand):
-
-    ./treasure           Item in THIS room
-    ../treasure          Item in the room ABOVE
-    chamber/spell        Item in the chamber below
-
-ABSOLUTE PATHS (from the root of the world):
-
-    /usr/bin/ls          System command at exact location
-    ~/documents/file     File in your home territory
+Без точки и черты терминал ищет общие команды системы, а не
+файлы рядом с тобой. Для своих скриптов всегда пиши  ./  в начале.
 
 --------------------------------------------------------------------------------
-⚡ PERMISSIONS: chmod
+⚡ ОТНОСИТЕЛЬНЫЕ и АБСОЛЮТНЫЕ ПУТИ
 --------------------------------------------------------------------------------
 
-Some items need permission before you can wield them.
-The chmod spell grants execution power:
+ОТНОСИТЕЛЬНЫЕ ПУТИ (считаются от того места, где ты стоишь):
 
-    chmod +x item        Make an item executable
-    ls -l item           Inspect an item's permissions
+    ./treasure           Вещь в ЭТОЙ комнате
+    ../treasure          Вещь в комнате ВЫШЕ
+    chamber/spell        Вещь в палате внизу
 
-READING PERMISSIONS:
-    -rwxr-xr-x   The 'x' means executable
-    -rw-r--r--   No 'x' means NOT executable
+АБСОЛЮТНЫЕ ПУТИ (считаются от самого корня мира):
+
+    /usr/bin/ls          Команда системы, точный адрес
+    ~/documents/file     Файл в твоих родных владениях
+
+--------------------------------------------------------------------------------
+⚡ ПРАВА: chmod
+--------------------------------------------------------------------------------
+
+Некоторые вещи нельзя взять в руки без разрешения.
+Заклинание chmod даёт силу запуска:
+
+    chmod +x item        Сделать вещь запускаемой (executable)
+    ls -l item           Посмотреть права вещи
+
+КАК ЧИТАТЬ ПРАВА:
+    -rwxr-xr-x   Буква 'x' значит: можно запускать
+    -rw-r--r--   Нет 'x' - запускать НЕЛЬЗЯ
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ PERMISSION REFERENCE                                                       │
+│ ШПАРГАЛКА ПО ПРАВАМ                                                         │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ COMMAND              │ PURPOSE                                             │
-│ ls -l                │ Show detailed permissions for all files             │
-│ ls -F                │ Show type indicators (* = executable)               │
-│ chmod +x FILE        │ Grant execution permission                         │
-│ cat FILE             │ Read a script before running it                     │
-│ file FILE            │ Identify what type of file something is             │
+│ КОМАНДА              │ ЗАЧЕМ                                                │
+│ ls -l                │ Показать подробные права всех файлов                 │
+│ ls -F                │ Показать значки (* = можно запустить)                │
+│ chmod +x FILE        │ Разрешить запуск файла                               │
+│ cat FILE             │ Прочитать скрипт перед запуском                      │
+│ file FILE            │ Узнать, что это за файл                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 ################################################################################
-#                    🔍 SEARCHING FILES: grep                                 #
+#                    🔍 ПОИСК В ФАЙЛАХ: grep                                  #
 ################################################################################
 
-The grep spell searches for a word inside a file:
+Заклинание grep ищет слово внутри файла:
 
     grep WORD FILENAME
 
-Try searching this very scroll for the word "treasure":
+Попробуй найти в этом самом свитке слово "treasure" (сокровище):
 
     grep treasure scroll
 
-grep only shows lines that MATCH your search term.
-This is invaluable when dealing with long files.
+grep показывает только те строки, где НАШЛОСЬ твоё слово.
+Это очень выручает, когда файл длинный-предлинный.
 
-    grep "executable" scroll     Find lines about executables
-    grep -i "COMBAT" scroll      Case-insensitive search
-
-################################################################################
-#                        🏆 ARMOURY CHALLENGES                                #
-################################################################################
-
-BASIC TRAINING:
-
-    1. See your arsenal:       ls -F
-    2. Inspect permissions:    ls -l
-    3. Claim the treasure:     ./treasure
-    4. Drink the potion:       ./potion
-
-INTERMEDIATE:
-
-    5. Search this scroll:     grep "potion" scroll
-    6. Enter the chamber:      cd chamber
-    7. Read the scroll there:  cat scroll
-    8. Come back:              cd ..
-
-ADVANCED:
-
-    9. Check your inventory:   echo $I
-   10. Check your health:      echo $HP
-   11. If a file won't run, fix it:  chmod +x filename
+    grep "executable" scroll     Найти строки про запуск (executable)
+    grep -i "COMBAT" scroll      Искать, не глядя на большие и малые буквы
 
 ################################################################################
-#                       ⚠️  COMBAT SAFETY                                    #
+#                        🏆 ИСПЫТАНИЯ ОРУЖЕЙНОЙ                               #
 ################################################################################
 
-ALWAYS inspect before executing:
+ДЛЯ НОВИЧКОВ:
 
-    cat item            Read the script before running it
-    file item           Check what type of file it is
-    ls -l item          Verify permissions
+    1. Осмотри свой арсенал:   ls -F
+    2. Проверь права:          ls -l
+    3. Забери сокровище:       ./treasure
+    4. Выпей зелье:            ./potion
 
-NEVER run a script you haven't read first!
-In the real world, unknown scripts can be dangerous.
+ДЛЯ БЫВАЛЫХ:
+
+    5. Поищи в свитке:         grep "potion" scroll
+    6. Войди в палату:         cd chamber
+    7. Прочитай свиток там:    cat scroll
+    8. Вернись обратно:        cd ..
+
+ДЛЯ МАСТЕРОВ:
+
+    9. Загляни в сумку:        echo $I
+   10. Проверь здоровье:       echo $HP
+   11. Файл не запускается? Почини:  chmod +x filename
 
 ################################################################################
-#                       🗺️  NAVIGATION                                       #
+#                       ⚠️  ПРАВИЛА БЕЗОПАСНОСТИ В БОЮ                       #
 ################################################################################
 
-YOUR ARSENAL IN THIS ROOM:
-    🗡️  treasure*    — Collect a weapon for your inventory
-    🧪  potion*      — Gain health points for combat
-    📜  scroll       — You're reading it!
-    🏰  chamber/     — The deepest room (boss fight!)
+ВСЕГДА осматривай вещь перед запуском:
 
-MOVEMENT:
-    cd chamber      Advance to the inner chamber
-    cd ..           Retreat to the cellar
-    pwd             Confirm your location
+    cat item            Прочитать скрипт перед запуском
+    file item           Узнать, что это за файл
+    ls -l item          Проверить права
+
+НИКОГДА не запускай скрипт, который ты сначала не прочитал!
+В настоящем мире незнакомые скрипты бывают опасными.
+
+################################################################################
+#                       🗺️  КУДА ИДТИ                                        #
+################################################################################
+
+ТВОЙ АРСЕНАЛ В ЭТОЙ КОМНАТЕ:
+    🗡️  treasure*    — Сокровище: оружие для твоей сумки
+    🧪  potion*      — Зелье: добавит очков здоровья для боя
+    📜  scroll       — Свиток. Ты читаешь его прямо сейчас!
+    🏰  chamber/     — Самая глубокая комната (битва с боссом!)
+
+КАК ХОДИТЬ:
+    cd chamber      Пройти во внутреннюю палату
+    cd ..           Вернуться в подвал (cellar)
+    pwd             Узнать, где ты сейчас
 
 ################################################################################

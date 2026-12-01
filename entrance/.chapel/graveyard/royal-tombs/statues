@@ -22,9 +22,9 @@ FUNCTIONS=${FUNCTIONS%entrance*}entrance/.functions
 # and this file has been renamed to 'pieces'
 if [ "$0" = "./king" ]; then
     cat << EOF
-You have already unveiled the secret number.
+Ты уже раскрыл тайное число.
 
-Remember it by adding it to your inventory:
+Запомни его — добавь в свой инвентарь:
 
 export I=7432,\$I
 EOF
@@ -33,11 +33,11 @@ fi
 
 # start the statue encounter
 cat << EOF
-Standing in front of the statues, you are thinking about the symbols
-on the padlock. Do you have an item in your inventory that looks familiar?
+Ты стоишь перед статуями и вспоминаешь знаки на старом замке.
+Нет ли у тебя в инвентаре предмета, который кажется знакомым?
 
 EOF
-printf "Do you have the item? y/n  "
+printf "У тебя есть этот предмет? y/n  "
 
 read RESP
 
@@ -45,33 +45,33 @@ if [ "$RESP" = "y" -o "$RESP" = "Y" ]; then
     if grep  --quiet --only-matching crown <<< $I; then
         cat << EOF
 
-You hold the crown in your hands, pondering where to place it.
+Ты держишь в руках корону (crown) и думаешь, куда её надеть.
 
 EOF
-        printf "Enter the number of the statue where you want to place the crown:  "
+        printf "Введи номер статуи, на которую хочешь надеть корону:  "
 
         read RESP
 
         if [ "${RESP:0:1}" -eq "5" -o "${RESP:0:2}" -eq "05" ]; then
             cat << EOF
 
-You come upon a solitary grave marked by a grand statue of a king,
-his once-majestic figure now weathered and worn. The crown
-that once adorned his head is missing. Vines climb the statue's base,
-weaving around the king's feet.
+Ты подходишь к одинокой могиле с большой статуей короля.
+Когда-то она была величественной, а теперь потёрлась от ветра
+и дождя. Короны на голове у короля нет. По подножию статуи
+вьются лозы и обвивают королевские ноги.
 
-As you gently place the crown on the statue's head, a low rumble
-echoes through the ground, and the stone king's eyes slowly open,
-glowing with an ethereal light. The statue shifts, raising its arm
-to reveal a hidden engraving on the base—a secret number, **7432**
-etched in ancient script. It faintly pulses gold, and the king nods
-solemnly to you before returning to stillness.
+Ты бережно надеваешь корону на голову статуи... Земля тихо
+гудит, и каменный король медленно открывает глаза — они
+светятся волшебным светом! Статуя шевелится, поднимает руку,
+и на подножии проступает тайная надпись — число **7432**,
+вырезанное древними буквами. Оно мерцает золотом. Король
+торжественно кивает тебе и снова замирает.
 
-Remove the crown from your inventory:
+Убери корону из инвентаря:
 
 export I=\$(sed 's/crown,//' <<< \$I)
 
-Remember the number by adding it to your inventory:
+Запомни это число — добавь его в свой инвентарь:
 
 export I=7432,\$I
 
@@ -80,35 +80,34 @@ EOF
         else
             cat << EOF
 
-The weathered gravestone is flanked by ivy-clad pillars, while a
-majestic marble statue stands atop it. The statue, depicting a serene
-figure in royal attire with a tilted crown, gazes out solemnly. Around
-the base, broken lanterns and cracked urns hint at past grandeur,
-their silence only interrupted by the rustling leaves and distant
-raven calls.
+По бокам старого надгробия стоят колонны, увитые плющом, а сверху —
+величественная мраморная статуя. Она изображает спокойную фигуру
+в королевской одежде, с короной набекрень, и смотрит вдаль очень
+серьёзно. Вокруг лежат разбитые фонари и треснувшие вазы — здесь
+когда-то было очень красиво. Тишину нарушает только шелест листьев
+и далёкое карканье ворона.
 
-As you adjust the crown on the statue's head, it slips from its
-precarious perch and falls to the ground with a clatter.
-In that instant, a dark shimmer of magic escapes from the statue,
-wrapping around you with an unsettling chill.
+Ты поправляешь корону на голове статуи, но она соскальзывает
+и с грохотом падает на землю. В тот же миг из статуи вырывается
+тёмное мерцающее колдовство и окутывает тебя неприятным холодом.
 
 EOF
             let HP=HP-5
             export HP
             if [ "$HP" -le 0 ]; then
                 cat << EOF
-A wave of unease washes over you, and a heavy weight seems to settle in
-your chest. You are slain by the magic.
+Тебя накрывает волна страха, а в груди будто лежит тяжёлый камень.
+Злое колдовство оказалось сильнее. Ты пал в бою.
 
 EOF
                 gameover
                 exit 1
             else
                 cat << EOF
-The magic leaves you feeling disoriented and uneasy, as if shadows
-of the past have momentarily clouded your mind and sapped your strength.
+После колдовства кружится голова и тревожно на душе — будто тени
+прошлого на миг затуманили разум и отняли у тебя силы.
 
-Deduct 5 from your HP variable:
+Вычти 5 из своего здоровья (переменная HP):
 
 let "HP=HP-5"
 
@@ -117,14 +116,14 @@ EOF
 
         fi
     else
-        echo "You don't have it! Continue searching."
+        echo "У тебя его нет! Продолжай поиски."
         echo
         exit
     fi
 
 else
     cat << EOF
-You step back from the statues, continuing your search for the Item.
+Ты отходишь от статуй и продолжаешь искать нужный предмет.
 EOF
 
 fi

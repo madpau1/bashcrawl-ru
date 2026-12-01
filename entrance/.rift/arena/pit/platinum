@@ -1,11 +1,11 @@
 #!/bin/bash
 if ! grep  --quiet --only-matching bracelet <<< $I; then
     cat << eof
-You have found an enchanted *bracelet* of chaotic
-necromancy!  Add it to your inventory.
+Ты нашёл зачарованный браслет хаоса — *bracelet*!
+Он полон тёмной магии.  Положи его в свою сумку.
 
 eof
 else
-    echo "This treasure has already been taken."
+    echo "Это сокровище уже забрали."
 fi
 

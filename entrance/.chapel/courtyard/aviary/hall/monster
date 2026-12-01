@@ -19,7 +19,7 @@ FUNCTIONS=${FUNCTIONS%entrance*}entrance/.functions
 . $FUNCTIONS
 
 roll() {
-    printf "Enter a number:  "
+    printf "Загадай число и введи его:  "
     read NUM
     ALPHA=$RANDOM
     OMEGA=$RANDOM
@@ -29,24 +29,24 @@ roll() {
     MONSTER=$RANDOM
     MONSTER=`echo $MONSTER | cut -b 1-2`
     NUM=`echo $NUM | cut -b 1-2`
-    echo "The monster rolled " $MONSTER
-    echo "You rolled " $NUM
+    echo "Чудище бросило кубик: " $MONSTER
+    echo "Твой бросок: " $NUM
     resolve
 }
 
 resolve() {
     if ! grep  --quiet --only-matching 'sword' <<< $I; then
         cat << EOF
-You do not have a sword!
+У тебя нет меча (sword)!
 
-Your attacks will be less effective.
+Без него твои удары будут слабее.
 
 EOF
         let NUM=NUM-10
     fi
     if [[ $MONSTER -eq $NUM ]]; then
         cat << EOF
-You each parry one another's attacks.  Roll again...
+Звон! Вы оба отбили удары друг друга.  Бросай ещё раз...
 
 EOF
 	roll
@@ -54,19 +54,19 @@ EOF
 
     if [[ $MONSTER -lt $NUM ]]; then
         cat << EOF
-A hit! A palpable hit!  You have slain the beast.
+Попадание! Точно в цель!  Чудище повержено!
 
 EOF
         cat << EOF > treasure
 #!/bin/bash
 if ! grep  --quiet --only-matching crown <<< \$I; then
     cat << eof
-You have found a **crown**!  Add it to your inventory.
+Вот это находка: золотая корона (**crown**)!  Положи её в инвентарь.
 
 eof
 
 else
-    echo "This treasure has already been taken."
+    echo "Это сокровище уже кто-то забрал."
 fi
 
 EOF
@@ -75,8 +75,8 @@ EOF
     else
         cat << EOF
 
-Your attack is deflected off the monster's leathery flesh.
-You take 5 points damage. Deduct this from your HP.
+Твой удар отскочил от толстой кожи чудища, как от сапога!
+Ты теряешь 5 очков здоровья. Отними их от своих HP.
 
 let HP=HP-5
 
@@ -85,9 +85,9 @@ EOF
         export HP
         if [ "$HP" -le 0 ]; then
             cat << EOF
-You have been slain by the monster.
+Чудище победило тебя. Приключение окончено.
 
-GAME OVER!
+GAME OVER! (ИГРА ОКОНЧЕНА!)
 
 EOF
             gameover
@@ -99,30 +99,30 @@ EOF
 
 if [ "$0" = "./carcass" ]; then
     cat << EOF
-You find the carcass of a foul beast.  Nothing of interest
-lies within its remains.
+Здесь лежит поверженное чудище.  Ничего интересного
+при нём больше нет.
 
 EOF
     exit 0
 fi
 
 cat << EOF
-A hulking three-legged beast, with a mouth full of fangs and
-a barbed tail and 8 arms, lumbers toward you.
+Огромное трёхногое чудище с пастью, полной клыков,
+колючим хвостом и восемью руками, топает прямо к тебе!
 
-If you have a sword, you can attack.  Otherwise, you should
-run.
+Если у тебя есть меч (sword), можно сразиться.  А если нет,
+лучше беги!
 
 EOF
-printf "Do you want to attack? y/n  "
+printf "Будешь сражаться? y/n (y — да, n — нет)  "
 read RESP
 
 if [ "$RESP" = "y" -o "$RESP" = "Y" ];then
     roll
 else
     cat << EOF
-You wisely turn and flee.  Quickly cd to the previous
-directory.
+Мудрое решение! Ты разворачиваешься и убегаешь.  Скорее
+вернись в прошлую комнату (папку) командой cd ..
 
 EOF
 fi

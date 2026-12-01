@@ -28,90 +28,89 @@ random_page () {
         0)
             cat << EOF
 
-View the world in color!
+Раскрась мир!
 
-If you have a modern, color terminal, you can view the
-output of the ls command in color!  This will still be a
-valid command if you don't have a color terminal, you just
-won't see colors.  Try this:
+Если у тебя современный цветной терминал, команда ls
+может показывать всё разными цветами! А если терминал
+не цветной — ничего страшного, команда всё равно
+сработает, просто цветов не будет. Попробуй:
 
 alias ls='ls -F --color=auto'
 
-Now when you run the "ls" command by itself, rooms
-(directories), scrolls (text files), and encounters
-(executable files) should each have different colors.
-Depending on the \$LS_COLORS variable, many other files will
-have different colors too!
+Теперь, когда ты наберёшь просто "ls", комнаты
+(папки), свитки (текстовые файлы) и встречи
+(исполняемые файлы-программы) будут разного цвета.
+А в зависимости от переменной \$LS_COLORS и многие
+другие файлы тоже раскрасятся!
 
-You can read more about colors by consulting the
-"dircolors" manual.  To read more, type this spell:
+Про цвета подробно написано в руководстве (manual)
+команды "dircolors". Чтобы его открыть, скажи заклинание:
 
 man dircolors
 
-In the manual, you can type 'q' (without quotes) to
-exit the manual page.
+Чтобы выйти из руководства, нажми 'q'
+(без кавычек).
 
 EOF
         ;;
         1)
             cat << EOF
 
-Keep track of where you've been!
+Запоминай, где ты был!
 
-Instead of using "cd <room>" and "cd .." to
-navigate the catacombs, you can keep track of the
-rooms you've been in by using "pushd" and "popd".
-"pushd", as the name implies, pushes the directory you
-pass as the argument onto the room (directory) stack.
-Use it like so:
+Вместо "cd <room>" и "cd .." можно бродить по
+катакомбам с командами "pushd" и "popd" — они
+запоминают комнаты, где ты побывал.
+"pushd" (от английского push — «толкать», «класть»)
+кладёт папку, которую ты назвал, на стопку комнат
+(стопку папок) и переносит тебя туда. Вот так:
 
 pushd <room>
 
-The angle brackets mean you specify the room (directory),
-you don't type the angle brackets.  To see your current
-stack, type the following command:
+Уголки < > значат: сюда впиши имя комнаты (папки).
+Сами уголки печатать не надо. Чтобы увидеть свою
+стопку, набери команду:
 
 dirs
 
-This will print out the list of directories on the stack.
-The data structure is a known as a stack, because you only
-add or remove elements from the top of the stack, it is also
-known as a LIFO (Last In, First Out) data structure.  To
-remove the top room (directory) from the stack, and change
-directory to the new directory on the top of the stack, use
-"popd", like so:
+Она покажет список папок в стопке. Это называется
+«стек» (stack — стопка). Представь стопку блинов:
+класть и брать можно только сверху! Поэтому стек ещё
+зовут LIFO (Last In, First Out — «последним пришёл,
+первым ушёл»). Чтобы снять верхнюю комнату (папку)
+со стопки и перейти в ту, что теперь оказалась сверху,
+используй "popd", вот так:
 
 popd
 
-This will remove the top element of the stack ("pop" it off the
-stack), and change directory to the next top of the stack.
+Команда снимет верхний элемент со стопки (pop — «вытащить»)
+и перенесёт тебя в папку, которая теперь сверху.
 
-Here's an example.  You're in a room (directory) called
-~/bashcrawl/entrance/field/, with the following
-other rooms:
+Вот пример. Ты стоишь в комнате (папке)
+~/bashcrawl/entrance/field/ (field — поле), а рядом
+есть такие комнаты:
 
 cemetary/ jail/ oubliette/
 
-To change directory to the cemetary, and place it on the directory
-stack, use this:
+Чтобы перейти на кладбище (cemetary) и положить его
+на стопку папок, набери:
 
 pushd cemetary
 
-Now, the directory stack (output of the "dirs" command),
-shows this:
+Теперь стопка папок (то, что покажет команда "dirs")
+выглядит так:
 
 ~/bashcrawl/entrance/field/cemetary ~/bashcrawl/entrance/field
 
-...and your current directory (present working directory,
-held in the \$PWD variable) is the cemetary.  To go back to
-the field, run "popd".  The directory stack will return to
-~/bashcrawl/entrance/field, and your current directory will
-be that directory.  You can mix and match "pushd" with "cd",
-and only the directories you add with "pushd" will be on the
-stack.  This is useful for returning to another directory,
-after exploring the rest of the dungeon.
+...а ты сейчас на кладбище (текущая папка хранится
+в переменной \$PWD). Чтобы вернуться в поле, набери
+"popd". Стопка снова станет такой:
+~/bashcrawl/entrance/field — и ты окажешься там же.
+"pushd" и "cd" можно смешивать: в стопку попадут только
+те папки, которые ты добавил через "pushd". Это удобно,
+чтобы вернуться назад, когда обойдёшь всё подземелье.
 
-Good luck!
+Удачи!
 
 EOF
         ;;
@@ -119,21 +118,21 @@ EOF
         [ -f ../monster ] && monster="monster" || monster="carcass"
         cat << EOF
 
-Map the entire dungeon!
+Нарисуй карту всего подземелья!
 
-You can see the layout of the entire dungeon using the
-"tree" command.  You may need to install it as a separate
-package, consult your operating system package manager for
-details on how to do this.  If you're reading this from the
-library, your relative current directory path should be:
+Команда "tree" (дерево) показывает, как устроено всё
+подземелье. Возможно, её придётся установить отдельно —
+спроси взрослого или загляни в менеджер пакетов своей
+системы. Если ты читаешь это в библиотеке, твой путь
+сейчас такой:
 
 entrance/chapel/courtyard/aviary/hall/library
 
-If you run the following command, from the library:
+Набери эту команду прямо в библиотеке:
 
 tree -F ..
 
-You should see this:
+И ты увидишь вот что:
 
 ..
 ├── library/
@@ -141,118 +140,110 @@ You should see this:
 │   └── tome*
 └── ${monster}*
 
-The "tree" command takes many of the same options as the
-"ls" command, including colors and viewing hidden files.  Go
-back to the entrance and try it out!
+Команда "tree" понимает многие те же флаги, что и "ls":
+и цвета, и показ скрытых файлов. Вернись ко входу
+(entrance) и попробуй!
 
 EOF
         ;;
     3)
         cat << EOF
 
-Use emacs mode to navigate the command prompt (CLI)!
+Бегай по командной строке в режиме emacs!
 
-By default, in Bash, emacs mode is enabled.  If it is not
-enabled you can run this in your shell:
+Обычно в Bash режим emacs уже включён. Если нет,
+набери в оболочке:
 
 set -o emacs
 
-This allows you to move the cursor in the shell faster than
-using the arrow keys alone.  Specific command key
-chords/combinations can be used, like so:
+Так курсор бегает по строке быстрее, чем одними
+стрелками. Вот волшебные сочетания клавиш:
 
-- Ctrl-a:  move cursor to the beginning of the line
-- Ctrl-e:  move cursor to the end of the line
-- Meta-b:  (or Alt-b), move backward one word
-- Meta-f:  (or Alt-f), move forward one word
-- Ctrl-u:  Cut from cursor to beginning of line
-- Ctrl-k:  Cut from cursor to end of line
-- Ctrl-w:  Cut previous word
-- Ctrl-y:  Paste what you just cut with Ctrl-u, Ctrl-k, or
-           Ctrl-w
-- Ctrl-_:  Undo last cut (may not work in all terminals)
+- Ctrl-a:  курсор в начало строки
+- Ctrl-e:  курсор в конец строки
+- Meta-b:  (или Alt-b), на одно слово назад
+- Meta-f:  (или Alt-f), на одно слово вперёд
+- Ctrl-u:  вырезать всё от курсора до начала строки
+- Ctrl-k:  вырезать всё от курсора до конца строки
+- Ctrl-w:  вырезать слово перед курсором
+- Ctrl-y:  вставить то, что вырезал через Ctrl-u, Ctrl-k
+           или Ctrl-w
+- Ctrl-_:  отменить вырезание (работает не везде)
 
-Now you can navigate the shell like a pro!
+Теперь ты носишься по оболочке, как настоящий мастер!
 
 EOF
         ;;
     4)
         cat << EOF
 
-Use the tmux terminal multiplexer!
+Колдуй с tmux — делителем терминала!
 
-tmux is a terminal multiplexer, which allows the user to
-manage sessions, windows, and panes within the terminal.
-The biggest reason to use a terminal multiplexer is that it
-keeps the shells in each of its panes persistent, meaning
-you can detach and reattach to tmux panes, windows, and
-sessions (possibly from another computer altogether),
-without losing your work, or where you were.  You can even
-use tmux to share the terminal with another user (who is
-using a different computer from the one you are using), just
-have them connect to the same session!
+tmux умеет делить один терминал на много частей:
+сеансы (sessions), окна (windows) и панели (panes).
+Главное его чудо: оболочки внутри tmux не пропадают.
+Можно отключиться от tmux и потом подключиться снова
+(даже с другого компьютера!) — и вся работа останется
+на месте. А ещё через tmux можно делить терминал с
+другом, который сидит за другим компьютером: пусть он
+просто подключится к тому же сеансу!
 
-tmux is a separate package, and may not be installed by
-default.  Consult your operating system package manager
-manual for details on installing tmux.
+tmux — отдельная программа, её может не быть сразу.
+Чтобы установить её, загляни в менеджер пакетов своей
+системы (или попроси взрослого помочь).
 
-You can launch tmux using the following command:
+Запустить tmux можно так:
 
 tmux new-session -s <session_name>
 
-Where <session_name> can be replaced by the arbitrary name
-you want to give the session.  If you don't want to name the
-session, you can leave off "-s <session_name>".
+Вместо <session_name> впиши любое имя для сеанса.
+Если имя не нужно, просто не пиши "-s <session_name>".
 
-By default, tmux will create the new session with one
-window, and that window will have but one pane.  Each pane
-created by tmux is a pseudo terminal, running its own
-independent shell.  There will be a status bar at the bottom
-of the tmux pane, with the session name (if any) and
-numbered windows.
+Сначала tmux создаёт сеанс с одним окном, а в окне —
+всего одна панель. Каждая панель — это как отдельный
+маленький терминал со своей оболочкой. Внизу будет
+строка состояния: имя сеанса (если есть) и номера окон.
 
-To interact with tmux inside of a tmux pane, you pass the
-prefix key, which is Ctrl-b by default.  You can then hit
-another key to have tmux do something useful.  One such
-useful thing is to split the tmux pane vertically, with a
-horizontal line separating your old pane and the freshly
-launched new pane on the bottom.  To do this, type the
-following:
+Чтобы отдать приказ самому tmux, нажми волшебную
+клавишу-префикс — обычно это Ctrl-b. Потом нажми ещё
+одну клавишу, и tmux что-нибудь сделает. Например,
+разрежет панель пополам: старая останется сверху,
+а новая появится снизу, между ними — линия. Для этого
+нажми:
 
 Ctrl-b, then %
 
-Instead of %, you can type " to split the pane horizontally,
-with a vertical line separating the two panes.  You can type
-:, to enter the tmux shell, and issue arbitrary tmux
-commands that way.  See the tmux manual for details:
+Если вместо % нажать ", панели встанут рядом — слева
+и справа, а между ними будет линия. Если нажать :,
+откроется командная строка tmux, и там можно писать
+любые команды tmux. Подробности — в руководстве:
 
 man tmux
 
-To detach from the tmux session, you can issue the following
-keystrokes:
+Чтобы отключиться от сеанса tmux, нажми:
 
 Ctrl-b, then d
 
-...for "Detach".  Then, later on, possibly from a different computer
-altogether (connecting to the computer running tmux over SSH
-or some other remote shell program), you can attach to the
-tmux session with the following command:
+...d — от слова "Detach" («отцепиться»). А потом, позже,
+можно вернуться — даже с другого компьютера (подключившись
+к тому, где работает tmux, через SSH или похожую
+программу). Вот команда, чтобы снова прицепиться к сеансу:
 
 tmux attach -t <session_name>
 
-tmux has a complete configuration language, which is by
-default stored in ~/.tmux.conf.  You can set up arbitrary
-keystrokes in the configuration file, to make tmux behave
-however you want.  The limit is your imagination!
+У tmux есть свой язык настроек. Обычно они хранятся
+в файле ~/.tmux.conf. Там можно придумать свои
+сочетания клавиш, чтобы tmux вёл себя так, как
+хочешь ты. Предел — только твоя фантазия!
 
 EOF
         ;;
     5)
         cat << EOF
 
-Learn simple brace expansion and for loops!
+Научись раскрывать фигурные скобки и крутить циклы!
 
-Let's say you have several files, named like so:
+Допустим, у тебя много файлов с такими именами:
 
 file00
 file01
@@ -263,16 +254,15 @@ file97
 file98
 file99
 
-You can loop through them, and perform any operation on
-them.  For instance, let's assume you want to compress each
-file individually, without adding them to a single, large
-tar (or ZIP) archive.   Instead of laboriously running the
-commands 100 times for 100 files, you can use a for loop,
-and operate on each file individually.
+Можно пройтись по ним по очереди и сделать с каждым
+что угодно. Например, сжать каждый файл отдельно, а не
+складывать всё в один большой архив tar (или ZIP).
+Вместо того чтобы 100 раз набирать команду для 100
+файлов, можно взять цикл for — он сам обойдёт каждый
+файл.
 
-One way to achieve this is through a simple brace expansion.
-In Bash, insted of writing the following (which is very
-labor intensive):
+Один способ — раскрытие фигурных скобок. В Bash
+вместо вот такой долгой и скучной работы:
 
 gzip file00
 gzip file01
@@ -283,26 +273,25 @@ gzip file97
 gzip file98
 gzip file99
 
-You can achieve the same results by typing the following
-brace expansion:
+можно получить то же самое одной строчкой со
+скобками:
 
 gzip file{00..99}
 
-You can also put this into a for loop, like so:
+А можно положить это в цикл for, вот так:
 
 for i in {00..99}; do
     gzip file\${i}
 done
 
-Yet another loop (that doesn't use a brace expansion) could
-be:
+А вот ещё один цикл (уже без фигурных скобок):
 
 for file in file*; do
     gzip \${file}
 done
 
-All of the above commands achieve the same result, each file
-will be compressed with gzip individually.
+Все эти команды делают одно и то же: каждый файл
+сжимается через gzip отдельно.
 
 EOF
         ;;
@@ -312,26 +301,26 @@ EOF
 
 cat << EOF
 
-You see a large tome on the table, open
-to a page in the middle of the book.
+На столе лежит большой старый фолиант (tome).
+Он раскрыт где-то на середине.
 
 EOF
 
-printf "Do you read it? y/n  "
+printf "Прочитаешь его? y/n (да/нет)  "
 read RESP
 
 if [ "${RESP}" = "y" -o "${RESP}" = "Y" ]; then
     cat << EOF
 
-The tome appears to be a book of spells.  Here is the
-first spell:
+Похоже, это книга заклинаний! Вот первое
+заклинание:
 
 EOF
 
     while [ "${RESP}" = 'y' -o "${RESP}" = 'Y' ]; do
         random_page
 
-        printf "Do you want to read another spell? y/n  "
+        printf "Прочитать ещё одно заклинание? y/n (да/нет)  "
         read RESP
     done
 fi
@@ -351,9 +340,9 @@ if $_has_amulet && $_has_coins; then
         mv .study study 2>/dev/null
         cat << EOF
 
-As you close the tome, you hear stone grinding behind you.
-One of the bookshelves has shifted, revealing a narrow
-passage into a hidden study!
+Ты закрываешь фолиант — и слышишь, как за спиной
+скрежещет камень. Одна из книжных полок отъехала
+в сторону! За ней узкий проход в тайный кабинет (study)!
 
     ls
     cd study
@@ -362,24 +351,24 @@ EOF
     elif [ -d study ]; then
         cat << EOF
 
-The passage to the hidden study remains open behind the
-bookshelf.
+Проход в тайный кабинет за книжной полкой
+всё ещё открыт.
 
 EOF
     fi
 elif [ -d .study ]; then
     # Tell the player what is missing instead of failing silently (#103).
     _missing=""
-    $_has_amulet || _missing="the amulet (cellar treasure)"
+    $_has_amulet || _missing="амулет (amulet, сокровище из погреба)"
     if ! $_has_coins; then
-        [ -n "$_missing" ] && _missing="$_missing and "
-        _missing="${_missing}the coins (treasure in cellar/armoury/chamber)"
+        [ -n "$_missing" ] && _missing="$_missing и "
+        _missing="${_missing}монеты (coins, сокровище в cellar/armoury/chamber)"
     fi
     cat << EOF
 
-As you close the tome, one of the bookshelves creaks, but it
-will not move.  Something you carry is missing.  You still
-need $_missing.
+Ты закрываешь фолиант. Одна из книжных полок скрипит,
+но не двигается. Похоже, у тебя чего-то не хватает.
+Тебе ещё нужны: $_missing.
 
 EOF
 fi

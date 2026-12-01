@@ -1,47 +1,48 @@
 
 ================================================================================
-                   THE ABANDONED LABORATORY
+                   ЗАБРОШЕННАЯ ЛАБОРАТОРИЯ
 ================================================================================
 
-An abandoned laboratory of a wizard long dead.
+Заброшенная лаборатория волшебника (wizard), которого
+давно уже нет в живых.
 
-A lone magickal torch ignites as you enter, shedding
-light on the workshop, and casts haunting shadows
-on every surface.
+Как только ты входишь, сам собой вспыхивает волшебный
+факел.  Он освещает мастерскую и отбрасывает на стены
+жутковатые тени.
 
-The flames lick the walls, burning off the moss that had
-gathered there. The burning moss sizzles in the silence
-of the catacombs, like angelic wailing or singing.
+Языки пламени лижут стены и выжигают мох, который
+там вырос.  Горящий мох шипит в тишине катакомб —
+будто где-то поют или плачут ангелы.
 
 ================================================================================
-                    CHAINING SPELLS: Pipes
+                    ЦЕПОЧКИ ЗАКЛИНАНИЙ: трубы (pipes)
 ================================================================================
 
-In the laboratory, the wizard's notes describe how to
-CHAIN commands together, feeding the output of one spell
-into another:
+В лаборатории лежат записи волшебника (wizard).  В них
+сказано, как СОЕДИНЯТЬ команды в цепочку: то, что выдаёт
+одно заклинание, сразу попадает в следующее:
 
-COMMAND                          PURPOSE
+КОМАНДА                          ЗАЧЕМ ОНА
 --------                         --------
-cmd1 | cmd2                      Pipe: output of cmd1 feeds into cmd2
-cat scroll | grep "wizard"       Find lines containing "wizard"
-ls | wc -l                       Count how many items are in a room
+cmd1 | cmd2                      Труба: вывод cmd1 попадает в cmd2
+cat scroll | grep "wizard"       Найти строки со словом "wizard"
+ls | wc -l                       Сосчитать, сколько вещей в комнате
 
-These "pipes" are one of the most powerful tools in the
-terminal. They let you combine simple commands into
-complex operations.
+Эти «трубы» — одна из самых могучих сил терминала.
+С ними из простых команд можно собрать настоящее
+сложное заклинание.
 
-Try examining the ghost before you face it:
+Прежде чем сражаться с призраком (ghost), изучи его:
 
     $ file ghost
     $ cat ghost | head -20
 
 ================================================================================
-                       NAVIGATION
+                       КУДА ИДТИ
 ================================================================================
 
-    ./ghost          Face the ghost (if you dare!)
-    cd ..            Retreat to the nursery
-    cd ../..         Return to the stronghold
+    ./ghost          Сразиться с призраком (если не боишься!)
+    cd ..            Отступить в оранжерею
+    cd ../..         Вернуться в крепость
 
 ================================================================================

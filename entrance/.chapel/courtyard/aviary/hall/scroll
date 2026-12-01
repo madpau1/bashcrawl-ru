@@ -1,75 +1,78 @@
 
 ################################################################################
-#                      🏚️  THE DARKENED HALL                                  #
+#                      🏚️  ТЁМНЫЙ ЗАЛ                                         #
 ################################################################################
 
-ANCIENT WISDOM: Know Your Enemy
+ДРЕВНЯЯ МУДРОСТЬ: Узнай своего врага
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The air grows thick and foul.  Claw marks gouge the stone
-walls, and the remnants of shattered weapons litter the
-floor.  Something dangerous lurks ahead.
+Воздух здесь тяжёлый и пахнет чем-то неприятным. На каменных
+стенах — глубокие следы когтей, а на полу валяются обломки
+мечей и щитов. Впереди прячется кто-то опасный!
 
-Before you proceed, prepare yourself.
-
---------------------------------------------------------------------------------
-⚡ CHECK YOUR READINESS
---------------------------------------------------------------------------------
-
-A wise adventurer checks their supplies before battle:
-
-    echo $I           Check your inventory
-    echo $HP          Check your health
-
-If you have a SWORD, your attacks will be stronger.
-If you don't, consider retreating to find one.
-
-    If your inventory shows:  sword,amulet,
-    you are ready to fight.
-
-    If not:  cd ..  to go back and explore.
+Прежде чем идти дальше, приготовься.
 
 --------------------------------------------------------------------------------
-⚡ VARIABLE TESTING: grep
+⚡ ГОТОВ ЛИ ТЫ?
 --------------------------------------------------------------------------------
 
-The grep spell searches for a pattern within text.
-It can check if you carry a specific item:
+Мудрый герой перед битвой проверяет свои запасы:
+
+    echo $I           Посмотреть инвентарь (что лежит в мешке)
+    echo $HP          Посмотреть здоровье (HP — очки жизни)
+
+Если у тебя есть МЕЧ (sword), твои удары будут сильнее.
+Если меча нет, лучше вернуться и сначала найти его.
+
+    Если в инвентаре написано:  sword,amulet,
+    значит, ты готов к бою.
+
+    Если нет:  cd ..  — вернись назад и поищи ещё.
+
+--------------------------------------------------------------------------------
+⚡ ПРОВЕРКА ПЕРЕМЕННОЙ: grep
+--------------------------------------------------------------------------------
+
+Заклинание grep ищет слово внутри текста.
+С его помощью можно проверить, есть ли у тебя нужный предмет:
 
     grep sword <<< "$I"
 
-If 'sword' is in your inventory, grep will print it.
-If not, grep prints nothing and returns an error code.
+Если 'sword' (меч) есть в инвентаре, grep покажет его.
+Если нет, grep промолчит и вернёт код ошибки.
+
+$I — это переменная: волшебная коробочка с именем, в которой
+хранится список твоих вещей.
 
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ GREP REFERENCE                                                             │
+│ ШПАРГАЛКА ПО GREP                                                           │
 ├─────────────────────────────────────────────────────────────────────────────┤
-│ COMMAND                      │ PURPOSE                                     │
-│ grep WORD FILE               │ Search for WORD in a file                   │
-│ grep WORD <<< "$VAR"         │ Search for WORD in a variable               │
-│ grep --quiet WORD <<< "$I"   │ Silent check (for scripts)                  │
-│ grep -r WORD .               │ Search all files recursively                │
+│ КОМАНДА                      │ ЧТО ДЕЛАЕТ                                   │
+│ grep WORD FILE               │ Найти слово WORD в файле FILE                │
+│ grep WORD <<< "$VAR"         │ Найти слово WORD в переменной                │
+│ grep --quiet WORD <<< "$I"   │ Тихая проверка (для скриптов)                │
+│ grep -r WORD .               │ Искать во всех файлах, во всех папках        │
 └─────────────────────────────────────────────────────────────────────────────┘
 
 --------------------------------------------------------------------------------
-⚡ WHAT LIES AHEAD
+⚡ ЧТО ЖДЁТ ВПЕРЕДИ
 --------------------------------------------------------------------------------
 
-A fearsome beast guards this hall.  To fight it:
+Этот зал сторожит страшное чудище. Чтобы сразиться с ним:
 
     ./monster
 
-The combat system will ask you to enter numbers.
-The beast and you each "roll" — higher roll wins.
-Having a sword gives you a significant advantage.
+Игра попросит тебя вводить числа.
+Ты и чудище «бросаете кубик» — у кого больше, тот и победил.
+С мечом у тебя гораздо больше шансов на победу.
 
-If you defeat the monster, a treasure will appear.
+Если победишь чудище, появится сокровище.
 
-If your HP reaches 0, the game is over.
-Remember:  you can deduct damage manually:
+Если твоё здоровье (HP) упадёт до 0, игра закончится.
+Помни: урон нужно вычитать самому, вот так:
 
     let "HP=HP-5"
 
-GOOD LUCK, ADVENTURER.
+УДАЧИ, ОТВАЖНЫЙ ГЕРОЙ!
 
 ################################################################################
